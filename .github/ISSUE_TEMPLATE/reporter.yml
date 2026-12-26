@@ -1,0 +1,48 @@
+name: Reporter compatibility
+description: Share how a JUnit XML reporter handles a failed test and two partial reruns.
+title: "[Reporter] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use two test cases with invented names. Fail one, rerun only the other, then pass the first one.
+        [See the three-run check](https://github.com/duytran2525/StillRed/blob/main/docs/reports.md#can-i-use-another-runner).
+        This form is public. Keep real XML, private logs, paths, credentials and agent transcripts out of it.
+        For sensitive bugs, use [private vulnerability reporting](https://github.com/duytran2525/StillRed/security/advisories/new).
+  - type: input
+    id: reporter
+    attributes:
+      label: Reporter and version
+      placeholder: "pytest 9.1.1, xunit2"
+    validations:
+      required: true
+  - type: input
+    id: stillred
+    attributes:
+      label: StillRed version and Python version
+      placeholder: "StillRed 0.3.0, Python 3.14"
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What happened after each run?
+      description: Include the exit code and state of the same test. Mention changes to the test name or class.
+      placeholder: |
+        1.xml — exit 1, failed
+        2.xml — exit 1, absent
+        3.xml — exit 0, verified
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Minimal steps or a synthetic example
+      description: Which settings produced these results? What did you expect instead, if anything?
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Public example
+      options:
+        - label: I used invented test names and removed all private data.
+          required: true

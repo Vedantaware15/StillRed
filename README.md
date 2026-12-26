@@ -1,44 +1,51 @@
 # StillRed
 
+[![Linux and Windows tests](https://github.com/duytran2525/StillRed/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/duytran2525/StillRed/actions/workflows/test.yml) · [Tiếng Việt](docs/vi.md)
+
 **The rerun passed. Did it run the failing test?**
 
-StillRed reads [pytest-style JUnit XML](docs/reports.md#junit-input-contract)
-and shows which failures still need a passing rerun. Each finding names the
-report where the test failed and, when available, the report that verified it.
-Keep the files across CI jobs or coding sessions. The CLI needs Python 3.11+
-and the standard library.
+StillRed compares [pytest-style JUnit XML](docs/reports.md#junit-input-contract)
+across CI jobs. It names each failed test, the file it failed in and the
+later report that verified it, if any. The CLI runs locally on Python 3.11+
+with the standard library.
 
-[Try it](#try-it) · [Track a rerun](#track-a-rerun) · [Use with an agent](#use-with-an-agent) · [Codex results](#what-changed-for-codex)
+**[Try it in your browser](https://bodoi.me/StillRed/)** · [Watch 26 seconds](https://bodoi.me/StillRed/#watch) · [Download the CLI](https://github.com/duytran2525/StillRed/releases/download/v0.3.0/stillred.pyz) · [Release and checksums](https://github.com/duytran2525/StillRed/releases/tag/v0.3.0)
 
-[![A green rerun passed 341 cases but covered only four of the ten failures. Six still need verification.](docs/rerun.svg)](examples/green.py)
+[![A green rerun passed 341 cases but covered only four of the ten failures. Six still need verification.](docs/rerun.svg)](https://bodoi.me/StillRed/#replay)
 
-**341 passed.** Only four of the ten earlier failures were among them.
-The other six still needed a rerun.
+**341 passed.** Only four of the ten earlier failures ran again. In the
+[interactive replay](https://bodoi.me/StillRed/#replay), select which of the six missing tests
+pass in a simulated third run. See how the checklist and exit code change.
+The first two reports come from a [recorded TOML upgrade](examples/green.py).
+
+[Try it locally](#try-it) · [Use your reports](#track-a-rerun) · [GitHub Actions](docs/reports.md#github-actions-reruns) · [Agent handoff](#use-with-an-agent) · [Codex results](#what-changed-for-codex)
 
 ## Try it
 
-From a checkout, run the offline demo.
+**One command with uv.** This fetches the v0.3.0 wheel from GitHub and
+runs a small checkout example. No clone or account required.
 
 ```sh
-python -m stillred demo
+uvx --from https://github.com/duytran2525/StillRed/releases/download/v0.3.0/stillred-0.3.0-py3-none-any.whl stillred demo
 ```
 
-A coupon test fails. The next job tests only guest checkout. The coupon
-test is absent from the rerun, so the failure stays open until run three.
+**Python only.** Download [stillred.pyz](https://github.com/duytran2525/StillRed/releases/download/v0.3.0/stillred.pyz) and run
+`python -I stillred.pyz demo`. Both commands show a coupon test failing,
+a guest-only rerun passing and the coupon failure staying open until run three.
 
-To install in isolation and run the same demo in one step, use uv.
-
-```sh
-uvx --from . stillred demo
-```
-
-To keep the command, use `python -m pip install .` in your environment.
-To [build the portable version](tools/zipapp_build.py), run
-`python tools/zipapp_build.py` from a checkout. If you have the
-`stillred.pyz` release file, skip the build. Run `python -I stillred.pyz demo`.
-No account, model or server required.
+**From a checkout**, use `python -m stillred demo` or install the command
+in an isolated environment with `python -m pip install .`.
+To [build the portable file](tools/zipapp_build.py), run
+`python tools/zipapp_build.py`.
 
 ### See the six missing tests
+
+Download the [offline replay ZIP](https://github.com/duytran2525/StillRed/archive/dbd729af0ef9e16219545f87a07015ab3a08faeb.zip), extract it and open `index.html`.
+For the exact same six findings in your terminal, extract `reports.zip`
+from that folder next to the portable CLI. Run
+`python -I stillred.pyz check reports/ --markdown`. Exit 1 is expected.
+
+You can also recreate the two reports directly from a source checkout.
 
 ```sh
 python examples/green.py --save demo-reports
@@ -176,5 +183,14 @@ script if it already tracks the evidence you need. StillRed fits a short
 history of partial reruns held in files. It cannot tell you why a test
 failed or whether a build is safe to ship.
 
+## Help test a reporter
+
+Does your test runner preserve the same test ID across reruns?
+[Try three tiny jobs](docs/reports.md#can-i-use-another-runner) and
+[share a compatibility result](https://github.com/duytran2525/StillRed/issues/new?template=reporter.yml).
+Use invented names and leave private logs out. If StillRed caught a gap
+in your CI, star the repo to find it again.
+
 [Report format](docs/reports.md) · [Agent integration](docs/agents.md) ·
-[Security](SECURITY.md) · [Contributing](CONTRIBUTING.md) · [MIT](LICENSE)
+[Security](SECURITY.md) · [Contributing](CONTRIBUTING.md) ·
+[Code of conduct](CODE_OF_CONDUCT.md) · [MIT](LICENSE)
