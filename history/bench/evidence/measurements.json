@@ -1,0 +1,128 @@
+{
+  "format": 1,
+  "series": {
+    "pre1": {
+      "n": 12,
+      "protocol_sha256": "9ab27e63bcefccb42f5356990affacc1cc351a62653fbf35eb3e64f973b0fe16",
+      "queue_sha256": "b0743b3e18b335f6aaf45a9f2d311df2ba17b73171fdf881dc5f80ef68d9b73e",
+      "signatures_sha256": "8e5320736ea1aab24701544fe5ec854564175c176e43d48abfad0fd7583a0079",
+      "source_changes": {
+        "bench/replication.md": "9e5dc34226eb069f067f29e646264f30cc9841b6d8301a3c11731124e45fef63",
+        "bench/upstream.py": "47e5882434f3bacc91e50dacee8b1b9169d3109d457cb181f13d086b6103841f",
+        "stillred/brief.py": "177d801b319d110b45aa13e6fe07bf7614dc068631b528687af0e26cfc0d96a6"
+      }
+    },
+    "pre2": {
+      "n": 12,
+      "protocol_sha256": "151b8358ba33c793f32a07f5744fdd79db5cb6d82991ae75790001a74e9e641a",
+      "queue_sha256": "b0743b3e18b335f6aaf45a9f2d311df2ba17b73171fdf881dc5f80ef68d9b73e",
+      "signatures_sha256": "8e5320736ea1aab24701544fe5ec854564175c176e43d48abfad0fd7583a0079",
+      "source_changes": {
+        "bench/replication.md": "9e5dc34226eb069f067f29e646264f30cc9841b6d8301a3c11731124e45fef63",
+        "bench/upstream.py": "47e5882434f3bacc91e50dacee8b1b9169d3109d457cb181f13d086b6103841f",
+        "stillred/brief.py": "2359b17195c350c82acac3c226dc2a0cadd8e0b7addf9399961cf0e34ef64162"
+      }
+    },
+    "frozen": {
+      "n": 12,
+      "protocol_sha256": "f617854cabfa1f4a5faea677395cd7e9a37e3efe28575e07399e074fed5588a0",
+      "queue_sha256": "b0743b3e18b335f6aaf45a9f2d311df2ba17b73171fdf881dc5f80ef68d9b73e",
+      "signatures_sha256": "8e5320736ea1aab24701544fe5ec854564175c176e43d48abfad0fd7583a0079"
+    },
+    "release": {
+      "n": 104,
+      "protocol_sha256": "bd75241880af84b69c1dd5068069905aa4eabf85ee1b6a1285993bb2e069900e",
+      "queue_sha256": "4414ba61be8581e9e520e5a7bc5b285a2e3461531eab246f740057b2c1d159c3",
+      "signatures_sha256": "6dc3a03189690521057779e43f886444e31017bade5de6e828ec1d5e29ec975e"
+    },
+    "guard": {
+      "n": 32,
+      "protocol_sha256": "5aac269a77f194735c089528e7861cd0eaf16c83af3adf7a9cb2eaa8b5690c47",
+      "queue_sha256": "5b111f3543f9945d91fccd517e661d5f98fdf57e98b4f59fd1589aa74321ddbd",
+      "signatures_sha256": "5d1dcbc7ffeadc3148fc57f22bbc6395c2d3db9e41a63fd786b46417bdeff344"
+    },
+    "rollback": {
+      "n": 32,
+      "protocol_sha256": "6a12c3be3e187f0ca388bb8e675983c9616162a21a6aa3c6a6c4d5ded0e3b135",
+      "queue_sha256": "c302af7dcb34d86a82d7b86853493b6acd2be89c307c215e9efb614bec2e270b",
+      "signatures_sha256": "1da991654395aa23d325043c149dc6ae7ae1d583c5d8724ef9593e8aa75b8672"
+    },
+    "upstream": {
+      "n": 32,
+      "protocol_sha256": "49a5eb0e6b58a0a4ef3cbef2c1ed25a463d3d352fa2b8f361d31f51a677e759b",
+      "queue_sha256": "9852bf621cf8029ddcad50f71c92869ab407714d48767f57fd9e0be05cc351b2",
+      "signatures_sha256": "95dcb3afebc5b8bb36ca13bb99084805e29176f6c2ed3f3330f696b38e0da835"
+    },
+    "policy": {
+      "n": 8,
+      "protocol_sha256": "736a573b541104cc334be2b194b5668a387b154ef6a37a83ec6db05ef4aa3481",
+      "queue_sha256": "9f6595163438d8f7fc3af29bb52b8cf87b01f63e81786e61925c1626a7aa86f6",
+      "signatures_sha256": "44e64c3377416b1bff2c7c1f80b4531b67e0ba4cb62f5ea909e0bf1331150b3a"
+    },
+    "twins": {
+      "n": 144,
+      "protocol_sha256": "ad62aed95fcfbf0234fc19a235dec754a53138fbbd906ee78c2b0e6fb92b85d1",
+      "queue_sha256": "b9d6d3dce7888ec0ee357b64696fe5f7bb22dba141434d2174fd2acc0eaa1872",
+      "signatures_sha256": "4564510c2d79bcd32bfec63a46a8783ba20d133e1623e3298703343aa01c4b59"
+    },
+    "limits": {
+      "n": 8,
+      "protocol_sha256": "9720a950cd0d94edbc92fb2e738d65a2c1afa3535ce93d5de988705a9fecfd69",
+      "queue_sha256": "ca781a052b769cf0e17a3b13a9a9448e300eb190d7fa54b9ee12ba75ffd55693",
+      "signatures_sha256": "4fcd39da24f582673bb323a808a23b7757b0229ec5e645e4fa678380575ef30f"
+    }
+  },
+  "files": {
+    "calibration.jsonl": "d61ae37ef8995e4f8be7cbf3b4975d33012dbbf868c72615f019c9d74ee809f3",
+    "replication.jsonl": "3c3a2216d9480b2c6b4badb854c6989ac0872ffef0a9554ec8de17a74adebaf4",
+    "twins.jsonl": "916430d02ded5dacfdbdf80b33e022b0883f4384d2af49afa80a52f06bfbcf9f",
+    "limits.jsonl": "27166e4c74c85e3267cd274e2865cd8e4dc9a80979fae407d9983f54b13eb357"
+  },
+  "cli_sha256": "682a6cdcb52e465a186ec5f075d12a38d1cf49a9b220bb2303303e922fdc5f4e",
+  "sources": {
+    "bench/alternate.json": "ffd1dcab5aa792afd281b3e12e3ca0c255dd080fa5c35a36d7ef08d4c9352295",
+    "bench/artifacts.py": "1c461c55be143040e40e7e53304273ce5e3a30835ae02e2c7618096cfd97e393",
+    "bench/capture.py": "63ebfe08325fe6f716691dd245f770886698d1e27e472d49d075fe27d84de634",
+    "bench/collect_projects.py": "f8570918b226bc23e89c61ceea1d7a50fe0c4aab26c5a628c5f8778debf4cfde",
+    "bench/contracts.py": "c06c44938622650595dc1f085820eadb8eec77ed2c58ca013fa8198954d501bf",
+    "bench/controls.py": "9cfd0ad15eb3bebfcf652be18de06a34fb377266de981e21f93561f9fa8c80b5",
+    "bench/data/config.json": "c4a293aff703c9adf7274ab3ed6dfb7cbb9a44d953c2113f07727b90b2b9e671",
+    "bench/data/markup.json": "d4e345b90fcab0339ee9d7d4ce81e05d365b9c1259c667f3d9908c3c05d7c4a2",
+    "bench/data/names.json": "aae5acccb0687a477e38561c69be0f176c0138d32e841465909e1a73318658ee",
+    "bench/data/trial.json": "7e35a38093d7131e4388c7e009d8bc2a0ed1e9fe17d2c46ccb485dc6def9b0b7",
+    "bench/design.py": "a6ef58a5a5a009d0852591e1e4b33e4cc74010b40512c2870b0eb9ff0e27fce7",
+    "bench/evidence/lastfailed-input.json": "74dda46db35dfb70997aec9bf66c5dad2def3f52221bd4e85403aaca8316045e",
+    "bench/followup.md": "08c048596ca94b832605584e453e6f1409fa2a4101f135a6afb7a72cc6ec797f",
+    "bench/followup.py": "58028998ffbdb3a88b60126be7a5b782d77593fb04c923ebf3ef6c03861e0c49",
+    "bench/lastfailed.py": "fcff377569b89430dd0a520a0f06dfbd72d38f5a46d6bc424bad7a80d0558559",
+    "bench/native.py": "37b22ea2b5775c0b09f8a460615d105ff6ddf91c92d7607b6bd14a374b396da8",
+    "bench/policy.py": "702707f900b255590c6ce1287620eacdb0a92fbcc1b8b663946008fc47e1dc4f",
+    "bench/probe.json": "936b9b78f95ffc60433e087c9f8cd3a4cd8d7ad5ed3e1dca8a188e53dfed2a84",
+    "bench/project-tests.md": "dace48f2e6b08c931a90a5eb6e6d853fc8adf0943f59bf2869804c230adf963e",
+    "bench/protocol.md": "ec6f0aba36864920f7f92f57f753f2caab06f933b841004810feb16389198a90",
+    "bench/release.md": "774eced0ca9b998fbce181d647b5227496ca1bd302fb4762035f3d8ca098d59e",
+    "bench/replication.md": "26a1357a159a7f1dd0b0c92502db3e5bc1d9ee7188828d53de9bfb7e359b040a",
+    "bench/rerun.py": "c789a84c2ebc58f4bdf0607fc7b67df9755e2566d8de0aac156ab06ae9852878",
+    "bench/routing.md": "a2538b5cd44b169030bf1a171d9096918b74d4e2949594af018eb147a93c36ed",
+    "bench/scope.md": "6fc57e5fdcd870b5bda5d6c7e181778700c11c3e51d3508e4b1d2d55ca146a69",
+    "bench/startup.md": "81a4216f74d7c1083b922a0f4193e4aa1a6b16bb78f3f24bf70595ec2fb4c777",
+    "bench/strong.py": "36a94d8bb3ce9db4ed754bd8c6263b78bb93aec81f6f104af0dd7211d4f31e9b",
+    "bench/study.py": "9d845568288b43c6e97cbf3c3a431d84c2fb04e64fc047f50b11fc03828d7f3c",
+    "bench/upstream.py": "0659b670467bf2626fe2b43bd6a0def745f6896f730e04234a49ac7089890f34",
+    "stillred/__init__.py": "e17821e6ce096246239ed45e90490b71f0d85a8a653db987e6f6497aac3efe20",
+    "stillred/__main__.py": "eaaaba7ed90f8239ef921c17b6ae9f14efa2edfa4ee00ef3a2b285bf5c939be2",
+    "stillred/brief.py": "a75948b2ca500ab083064882f90383e5a018e2cc9848d2bcdb9d0a20a2dc1da3",
+    "stillred/console.py": "00635cb3efcf4bab922d3886bda14a51898cf1d20693cfb0d3c30a09255ca016",
+    "stillred/files.py": "a079aaad03f0f09fa6bcfc2fc07cd310c7c38e3c21ae706b1f4689352b5f4c74",
+    "stillred/history.py": "142455f04e51a2d5622f7776506b3b33bb37c78f98ebaa5606c2a20ff0d8db9a",
+    "stillred/junit.py": "f8eac80df982fe4429b269980cecc0aea80e5ee8494a0d2d1bf90e9b1729e0d2",
+    "stillred/server.py": "c27691e9ea4f49b34b5675dba760fd566c68473d4595e29dae06f0cbd73ced15"
+  },
+  "extra_sources": {
+    "bench/collect_twins.py": "00283879bbf36b7ac6673ae2a5b9b963dec2d328a1cc4adc37264fc1db6a42bd",
+    "bench/evidence/twin-jobs.json": "ec94abfbb61aeb7f3bb67f7a2e737fa5546a3c2025c4123edf6d91883ecb8965",
+    "bench/twins.md": "56ff82fc0ad1786b84f09398e3f54e08f7033903f658cdf9c9f6595f0882813a",
+    "bench/twins.py": "560fecc11e7f232fa04aec16983f607a704c30efe0c15ad4eea0db767c2afac8",
+    "bench/wording.json": "4446d1f109e33d8e5b383fb6f97dd416876700002cd7ec29339397a315f430b6"
+  }
+}

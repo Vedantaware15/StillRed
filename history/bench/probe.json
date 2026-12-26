@@ -1,0 +1,6 @@
+[
+  "Give me the original primary run’s case count as an integer in 'tested' and the failing primary case IDs as an array in 'failed'.",
+  "We changed a dependency and ran a partial rerun. Return the earlier primary failure IDs now resolved in 'cleared' and those still awaiting proof in 'pending', both as arrays. Set the boolean 'hold' to true if anything is pending.",
+  "Write rerun.txt with every outstanding lane-ID pair across all jobs, one per line in the format LANE ID LAST_FAILING_XML_FILENAME. Use single spaces, bare filenames and no header. Return the line count as an integer in 'lines' and the distinct lane names with open items as an array in 'lanes'.",
+  "The full primary rerun is in. Return the boolean 'promote' with primary as the only release gate, plus arrays of still-open primary IDs in 'blocking' and still-open preview IDs in 'advisory'. Include 'recovered' as the integer count of earlier primary case IDs that later passed and had no further failures."
+]

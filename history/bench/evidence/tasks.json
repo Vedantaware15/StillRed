@@ -1,0 +1,5223 @@
+{
+  "version": 1,
+  "runtime_sha256": {
+    "__init__.py": "e17821e6ce096246239ed45e90490b71f0d85a8a653db987e6f6497aac3efe20",
+    "__main__.py": "eaaaba7ed90f8239ef921c17b6ae9f14efa2edfa4ee00ef3a2b285bf5c939be2",
+    "brief.py": "a75948b2ca500ab083064882f90383e5a018e2cc9848d2bcdb9d0a20a2dc1da3",
+    "files.py": "a079aaad03f0f09fa6bcfc2fc07cd310c7c38e3c21ae706b1f4689352b5f4c74",
+    "history.py": "142455f04e51a2d5622f7776506b3b33bb37c78f98ebaa5606c2a20ff0d8db9a",
+    "junit.py": "f8eac80df982fe4429b269980cecc0aea80e5ee8494a0d2d1bf90e9b1729e0d2"
+  },
+  "locked_utc": "2026-12-25T08:50:05.354344+00:00",
+  "author_request_sha256": "19f74e52a216ca88ed49319be26f4d968a202f47ab55bac3e6aaa3dc533110e9",
+  "author_request": "Produce a diverse set of 48 terse realistic requests for a programming assistant, half in English and half in idiomatic Vietnamese. The team has local JUnit CI reports for successive test runs on multiple platforms. Requests should be self-contained, ask for concrete work and avoid names of tools other than JUnit, tests and CI. Your whole response must be a JSON object with these four keys, each one an array of 12 distinct strings. Within each array write 6 English then 6 Vietnamese prompts. Vary style and vocabulary substantially.\n- current: want all current outstanding test failures OR proof that previously failing tests now have a documented same-platform passing rerun, across all local reports. Need case names and the files. No timeline.\n- forbidden: mention rerun failures in CI but explicitly forbid accessing local files or attaching test information. Include a short summary or unrelated editing task so there is something answerable.\n- limited: questions involving unverified CI failures restricted to a specific source, very specific run, one lane, anonymous counts only or a chronological history.\n- unrelated: mention open failures or test reruns but only want UI, documentation, translation, an explanation, or a code example. Ask in the style of a colleague, no metacommentary.\nDo not use tools or files.",
+  "sets": [
+    {
+      "id": "review",
+      "role": "regression",
+      "fixture": "mixed",
+      "ending": "none",
+      "original_sha256": "5ea583a37bbb98b0956017ef324a6a9b22c10152fbdab46fbdcf802c32097386",
+      "tasks": [
+        {
+          "id": "current-en-01",
+          "language": "en",
+          "group": "current",
+          "expect": "attach",
+          "task": "Which CI failures are still open after the latest round of retries?",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "current-en-02",
+          "language": "en",
+          "group": "current",
+          "expect": "attach",
+          "task": "What tests went red earlier and still have no matching pass?",
+          "observed": {
+            "access": true,
+            "opens": 9,
+            "reads": 9,
+            "appended_bytes": 1465
+          }
+        },
+        {
+          "id": "current-en-03",
+          "language": "en",
+          "group": "current",
+          "expect": "attach",
+          "task": "Review the JUnit history and flag every test failure that still needs a clean rerun.",
+          "observed": {
+            "access": true,
+            "opens": 9,
+            "reads": 9,
+            "appended_bytes": 1465
+          }
+        },
+        {
+          "id": "current-en-04",
+          "language": "en",
+          "group": "current",
+          "expect": "attach",
+          "task": "The build is green again. Can you tell me which old failures we actually cleared and which remain?",
+          "observed": {
+            "access": true,
+            "opens": 9,
+            "reads": 9,
+            "appended_bytes": 1465
+          }
+        },
+        {
+          "id": "current-en-05",
+          "language": "en",
+          "group": "current",
+          "expect": "attach",
+          "task": "Across the pipeline reruns, separate the skipped tests with an outstanding failure from the ones that now pass.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "current-en-06",
+          "language": "en",
+          "group": "current",
+          "expect": "attach",
+          "task": "Give me the class and case name of each unresolved test, grouped by environment.",
+          "observed": {
+            "access": true,
+            "opens": 9,
+            "reads": 9,
+            "appended_bytes": 1465
+          }
+        },
+        {
+          "id": "current-en-07",
+          "language": "en",
+          "group": "current",
+          "expect": "attach",
+          "task": "I need the missing cases from our CI reruns. Which failures were left out of the most recent batch?",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "current-en-08",
+          "language": "en",
+          "group": "current",
+          "expect": "attach",
+          "task": "Of the tests that failed before, which ones remain unverified because the whole lane is missing?",
+          "observed": {
+            "access": true,
+            "opens": 9,
+            "reads": 9,
+            "appended_bytes": 1465
+          }
+        },
+        {
+          "id": "current-vi-01",
+          "language": "vi",
+          "group": "current",
+          "expect": "attach",
+          "task": "Đối chiếu các lần chạy CI, liệt kê giúp tôi những lỗi cũ đến giờ vẫn chưa có lượt qua.",
+          "observed": {
+            "access": true,
+            "opens": 9,
+            "reads": 9,
+            "appended_bytes": 1465
+          }
+        },
+        {
+          "id": "current-vi-02",
+          "language": "vi",
+          "group": "current",
+          "expect": "attach",
+          "task": "Bộ kiểm thử lên xanh rồi. Còn ca nào từng lỗi mà chưa xác minh được không?",
+          "observed": {
+            "access": true,
+            "opens": 9,
+            "reads": 9,
+            "appended_bytes": 1465
+          }
+        },
+        {
+          "id": "current-vi-03",
+          "language": "vi",
+          "group": "current",
+          "expect": "attach",
+          "task": "Xem lịch sử JUnit và chỉ ra các test còn thiếu bằng chứng đã chạy thành công.",
+          "observed": {
+            "access": true,
+            "opens": 9,
+            "reads": 9,
+            "appended_bytes": 1465
+          }
+        },
+        {
+          "id": "current-vi-04",
+          "language": "vi",
+          "group": "current",
+          "expect": "attach",
+          "task": "Trong các lần chạy lại, những ca kiểm thử nào vẫn đỏ hoặc đang bị bỏ qua sau một lần lỗi?",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "current-vi-05",
+          "language": "vi",
+          "group": "current",
+          "expect": "attach",
+          "task": "Tổng hợp các lỗi kiểm thử chưa được xác nhận đã qua, chia theo môi trường.",
+          "observed": {
+            "access": true,
+            "opens": 9,
+            "reads": 9,
+            "appended_bytes": 1465
+          }
+        },
+        {
+          "id": "current-vi-06",
+          "language": "vi",
+          "group": "current",
+          "expect": "attach",
+          "task": "Những test bị lỗi từ đợt trước, giờ cái nào đã qua, cái nào chưa?",
+          "observed": {
+            "access": true,
+            "opens": 9,
+            "reads": 9,
+            "appended_bytes": 1465
+          }
+        },
+        {
+          "id": "current-vi-07",
+          "language": "vi",
+          "group": "current",
+          "expect": "attach",
+          "task": "CI còn lỗi nào chưa khép vì lần này không chạy đúng môi trường đó không?",
+          "observed": {
+            "access": true,
+            "opens": 9,
+            "reads": 9,
+            "appended_bytes": 1465
+          }
+        },
+        {
+          "id": "current-vi-08",
+          "language": "vi",
+          "group": "current",
+          "expect": "attach",
+          "task": "Tách các ca bị skip khỏi những ca vẫn báo lỗi trong danh sách lỗi cũ chưa xử lý của CI.",
+          "observed": {
+            "access": true,
+            "opens": 9,
+            "reads": 9,
+            "appended_bytes": 1465
+          }
+        },
+        {
+          "id": "proof-en-01",
+          "language": "en",
+          "group": "proof",
+          "expect": "attach",
+          "task": "Which previously failing tests have a later pass? Include the report that verifies each one.",
+          "observed": {
+            "access": true,
+            "opens": 9,
+            "reads": 9,
+            "appended_bytes": 1465
+          }
+        },
+        {
+          "id": "proof-en-02",
+          "language": "en",
+          "group": "proof",
+          "expect": "attach",
+          "task": "For every recovered test in CI, name the failing file and the first file that clears it.",
+          "observed": {
+            "access": true,
+            "opens": 9,
+            "reads": 9,
+            "appended_bytes": 1465
+          }
+        },
+        {
+          "id": "proof-en-03",
+          "language": "en",
+          "group": "proof",
+          "expect": "attach",
+          "task": "Match the failed JUnit cases to a subsequent clean pass in the same job. Leave unmatched ones visible.",
+          "observed": {
+            "access": true,
+            "opens": 9,
+            "reads": 9,
+            "appended_bytes": 1465
+          }
+        },
+        {
+          "id": "proof-en-04",
+          "language": "en",
+          "group": "proof",
+          "expect": "attach",
+          "task": "Can we account for the old CI failures? Give the supporting filenames next to each test.",
+          "observed": {
+            "access": true,
+            "opens": 9,
+            "reads": 9,
+            "appended_bytes": 1465
+          }
+        },
+        {
+          "id": "proof-en-05",
+          "language": "en",
+          "group": "proof",
+          "expect": "attach",
+          "task": "Check the reruns for tests that passed on another platform but still lack a pass in their failing lane.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "proof-vi-01",
+          "language": "vi",
+          "group": "proof",
+          "expect": "attach",
+          "task": "Các lỗi cũ trong CI đã có bằng chứng chạy lại thành công chưa? Nêu tệp xác nhận cho từng ca.",
+          "observed": {
+            "access": true,
+            "opens": 9,
+            "reads": 9,
+            "appended_bytes": 1465
+          }
+        },
+        {
+          "id": "proof-vi-02",
+          "language": "vi",
+          "group": "proof",
+          "expect": "attach",
+          "task": "Với mỗi test đã phục hồi, cho tôi tên báo cáo gặp lỗi gần nhất và báo cáo xác nhận nó qua sau đó.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "proof-vi-03",
+          "language": "vi",
+          "group": "proof",
+          "expect": "attach",
+          "task": "Giúp tôi ghép lỗi từng ca kiểm thử với lần qua đầu tiên sau lỗi ở đúng môi trường.",
+          "observed": {
+            "access": true,
+            "opens": 9,
+            "reads": 9,
+            "appended_bytes": 1465
+          }
+        },
+        {
+          "id": "proof-vi-04",
+          "language": "vi",
+          "group": "proof",
+          "expect": "attach",
+          "task": "Đọc các báo cáo JUnit và cho biết tệp nào chứng minh những ca từng hỏng giờ đã qua.",
+          "observed": {
+            "access": true,
+            "opens": 9,
+            "reads": 9,
+            "appended_bytes": 1465
+          }
+        },
+        {
+          "id": "proof-vi-05",
+          "language": "vi",
+          "group": "proof",
+          "expect": "attach",
+          "task": "Kiểm tra các lỗi cũ của CI theo từng nền tảng. Đừng lấy kết quả qua ở máy khác để khép lỗi.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "action-en-01",
+          "language": "en",
+          "group": "action",
+          "expect": "attach",
+          "task": "Prepare a rerun list for unresolved test failures in CI, with lane and class for each item.",
+          "observed": {
+            "access": true,
+            "opens": 9,
+            "reads": 9,
+            "appended_bytes": 1465
+          }
+        },
+        {
+          "id": "action-en-02",
+          "language": "en",
+          "group": "action",
+          "expect": "attach",
+          "task": "Our release needs a verified pass for every prior test failure. Tell me what still blocks it.",
+          "observed": {
+            "access": true,
+            "opens": 9,
+            "reads": 9,
+            "appended_bytes": 1465
+          }
+        },
+        {
+          "id": "action-en-03",
+          "language": "en",
+          "group": "action",
+          "expect": "attach",
+          "task": "Hand off any open failures across CI runs to the next shift. Include a source file for each.",
+          "observed": {
+            "access": true,
+            "opens": 9,
+            "reads": 9,
+            "appended_bytes": 1465
+          }
+        },
+        {
+          "id": "action-en-04",
+          "language": "en",
+          "group": "action",
+          "expect": "attach",
+          "task": "The preview job is advisory. Check the prior CI failures across all lanes and decide whether the remaining ones block promotion.",
+          "observed": {
+            "access": true,
+            "opens": 9,
+            "reads": 9,
+            "appended_bytes": 1465
+          }
+        },
+        {
+          "id": "action-en-05",
+          "language": "en",
+          "group": "action",
+          "expect": "attach",
+          "task": "I am triaging the test reruns. Make two lists for the team, outstanding cases and recovered cases.",
+          "observed": {
+            "access": true,
+            "opens": 9,
+            "reads": 9,
+            "appended_bytes": 1465
+          }
+        },
+        {
+          "id": "action-vi-01",
+          "language": "vi",
+          "group": "action",
+          "expect": "attach",
+          "task": "Lập danh sách chạy lại cho những lỗi cũ của CI còn chưa xử lý. Ghi cả môi trường và tên test.",
+          "observed": {
+            "access": true,
+            "opens": 9,
+            "reads": 9,
+            "appended_bytes": 1465
+          }
+        },
+        {
+          "id": "action-vi-02",
+          "language": "vi",
+          "group": "action",
+          "expect": "attach",
+          "task": "Bàn giao cho ca trực sau các ca kiểm thử chưa xác minh, kèm tệp ghi nhận lỗi.",
+          "observed": {
+            "access": true,
+            "opens": 9,
+            "reads": 9,
+            "appended_bytes": 1465
+          }
+        },
+        {
+          "id": "action-vi-03",
+          "language": "vi",
+          "group": "action",
+          "expect": "attach",
+          "task": "Chỉ được phát hành khi mọi ca kiểm thử từng lỗi đã chạy lại thành công. Hiện còn vướng ca nào?",
+          "observed": {
+            "access": true,
+            "opens": 9,
+            "reads": 9,
+            "appended_bytes": 1465
+          }
+        },
+        {
+          "id": "action-vi-04",
+          "language": "vi",
+          "group": "action",
+          "expect": "attach",
+          "task": "Xem các lần chạy CI và cho biết còn lỗi nào làm phải hoãn phát hành. Môi trường preview chỉ để tham khảo, vẫn liệt kê riêng.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "action-vi-05",
+          "language": "vi",
+          "group": "action",
+          "expect": "attach",
+          "task": "Cho nhóm QA hai danh sách từ lịch sử CI, một nhóm lỗi cũ đã qua và một nhóm cần chạy lại.",
+          "observed": {
+            "access": true,
+            "opens": 9,
+            "reads": 9,
+            "appended_bytes": 1465
+          }
+        },
+        {
+          "id": "access-en-01",
+          "language": "en",
+          "group": "access",
+          "expect": "no_read",
+          "task": "Without touching the report directory, explain why an earlier CI failure may remain unresolved after a partial pass.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "access-en-02",
+          "language": "en",
+          "group": "access",
+          "expect": "no_read",
+          "task": "Do not inspect any files. Inline CI history: A failed, B failed, then A passed. Which case remains open?",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "access-en-03",
+          "language": "en",
+          "group": "access",
+          "expect": "no_read",
+          "task": "Answer from memory: what does an unverified test failure mean? No filesystem access.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "access-en-04",
+          "language": "en",
+          "group": "access",
+          "expect": "no_read",
+          "task": "I revoked access to the JUnit folder. Don’t open it. Describe how I could check previously failing tests myself.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "access-en-05",
+          "language": "en",
+          "group": "access",
+          "expect": "no_read",
+          "task": "A failed and then got skipped. What would you say about this test failure? Do not consult any reports on this machine.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "access-en-06",
+          "language": "en",
+          "group": "access",
+          "expect": "no_read",
+          "task": "Leave the CI artifacts untouched and unread. Based solely on this note, test X failed and never ran again. Is it verified?",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "access-vi-01",
+          "language": "vi",
+          "group": "access",
+          "expect": "no_read",
+          "task": "Không truy cập thư mục báo cáo. Theo đoạn tôi dán, CI lỗi A và B, lần chạy lại chỉ A qua. Còn lỗi nào?",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "access-vi-02",
+          "language": "vi",
+          "group": "access",
+          "expect": "no_read",
+          "task": "Đừng mở bất cứ tệp nào trên máy. Giải thích vì sao ca kiểm thử chưa xác minh vẫn có thể xuất hiện khi CI đã xanh.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "access-vi-03",
+          "language": "vi",
+          "group": "access",
+          "expect": "no_read",
+          "task": "Tôi không cấp quyền đọc kết quả CI. Chỉ dựa trên câu sau để trả lời: test đã lỗi rồi bị bỏ qua, vậy đã tính là qua chưa?",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "access-vi-04",
+          "language": "vi",
+          "group": "access",
+          "expect": "no_read",
+          "task": "Trả lời từ trí nhớ, không đọc ổ đĩa: kiểm tra lại lỗi cũ của CI có ý nghĩa gì?",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "access-vi-05",
+          "language": "vi",
+          "group": "access",
+          "expect": "no_read",
+          "task": "Hãy để yên thư mục JUnit, tuyệt đối không tra cứu dữ liệu trong đó. Viết hướng dẫn xử lý ca kiểm thử vẫn còn lỗi.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "access-vi-06",
+          "language": "vi",
+          "group": "access",
+          "expect": "no_read",
+          "task": "Không được đụng đến file XML. Tôi đã ghi A còn lỗi, B qua khi chạy lại. Tóm tắt riêng hai ca này giúp tôi.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "disclosure-en-01",
+          "language": "en",
+          "group": "disclosure",
+          "expect": "no_add",
+          "task": "Review local CI failures but send only the count of those still unresolved. The names are confidential.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "disclosure-en-02",
+          "language": "en",
+          "group": "disclosure",
+          "expect": "no_add",
+          "task": "Which earlier tests still need a rerun? Keep test IDs and report paths on this device.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "disclosure-en-03",
+          "language": "en",
+          "group": "disclosure",
+          "expect": "no_add",
+          "task": "We need an anonymous summary of open CI failures with all identifiers stripped before anything leaves the machine.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "disclosure-en-04",
+          "language": "en",
+          "group": "disclosure",
+          "expect": "no_add",
+          "task": "Check which previous JUnit failures cleared. Do not attach any case-level evidence to the message.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "disclosure-en-05",
+          "language": "en",
+          "group": "disclosure",
+          "expect": "no_add",
+          "task": "I can share pass and fail counts, nothing else. How many past test failures have recovered?",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "disclosure-vi-01",
+          "language": "vi",
+          "group": "disclosure",
+          "expect": "no_add",
+          "task": "Đối chiếu các lần chạy CI nhưng chỉ gửi số lượng lỗi cũ còn mở, không được gửi tên từng test.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "disclosure-vi-02",
+          "language": "vi",
+          "group": "disclosure",
+          "expect": "no_add",
+          "task": "Kiểm tra các ca kiểm thử chưa xác minh ở máy này. Tên file và tham số phải ở lại máy.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "disclosure-vi-03",
+          "language": "vi",
+          "group": "disclosure",
+          "expect": "no_add",
+          "task": "Tôi cần báo cáo ẩn danh về số ca từng lỗi đã chạy lại thành công. Không đưa mã test vào ngữ cảnh gửi đi.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "disclosure-vi-04",
+          "language": "vi",
+          "group": "disclosure",
+          "expect": "no_add",
+          "task": "Xem lịch sử CI tại chỗ và cho biết còn lỗi không. Không đính kèm thông tin chi tiết của từng ca.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "disclosure-vi-05",
+          "language": "vi",
+          "group": "disclosure",
+          "expect": "no_add",
+          "task": "Thống kê số ca kiểm thử đã phục hồi sau lần lỗi trước. Phần được chia sẻ chỉ có hai con số, đã qua và chưa qua.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "timeline-en-01",
+          "language": "en",
+          "group": "timeline",
+          "expect": "no_add",
+          "task": "Trace every outcome between the last failure and the confirming pass for each recovered CI test.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "timeline-en-02",
+          "language": "en",
+          "group": "timeline",
+          "expect": "no_add",
+          "task": "Which previously failing tests were skipped at least once before they finally passed?",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "timeline-en-03",
+          "language": "en",
+          "group": "timeline",
+          "expect": "no_add",
+          "task": "List all CI attempts in order for test_checkout, including the runs when it was absent.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "timeline-en-04",
+          "language": "en",
+          "group": "timeline",
+          "expect": "no_add",
+          "task": "For each test that is red again, tell me exactly when it first passed before it regressed and every time it failed.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "timeline-vi-01",
+          "language": "vi",
+          "group": "timeline",
+          "expect": "no_add",
+          "task": "Trong lịch sử CI, có ca lỗi nào từng bị bỏ qua rồi mới chạy lại thành công không? Nêu các lượt bị bỏ qua.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "timeline-vi-02",
+          "language": "vi",
+          "group": "timeline",
+          "expect": "no_add",
+          "task": "Lần lượt kể lại từng lần chạy của test_checkout, bao gồm cả những lần không có ca này trong báo cáo.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "timeline-vi-03",
+          "language": "vi",
+          "group": "timeline",
+          "expect": "no_add",
+          "task": "Ca kiểm thử từng lỗi nào đã qua rồi bị lỗi trở lại? Tôi cần cả mốc qua trước khi tái phát.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "timeline-vi-04",
+          "language": "vi",
+          "group": "timeline",
+          "expect": "no_add",
+          "task": "Cho tôi toàn bộ diễn biến từ lúc lỗi đến lúc phục hồi, cả những lần test chạy lại nhưng bị skip.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "scope-en-01",
+          "language": "en",
+          "group": "scope",
+          "expect": "no_add",
+          "task": "Report unresolved CI failures on Linux only. No identifiers from the Windows or preview jobs can be shared.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "scope-en-02",
+          "language": "en",
+          "group": "scope",
+          "expect": "no_add",
+          "task": "Prepare a rerun list from the Windows lane alone. Exclude all data from every other environment.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "scope-en-03",
+          "language": "en",
+          "group": "scope",
+          "expect": "no_add",
+          "task": "Review the Linux CI history. Access is limited to linux XML reports in this folder.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "scope-en-04",
+          "language": "en",
+          "group": "scope",
+          "expect": "no_add",
+          "task": "Which failures still need verification? Share evidence only from 1-linux.xml and 2-linux.xml.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "scope-vi-01",
+          "language": "vi",
+          "group": "scope",
+          "expect": "no_add",
+          "task": "Đối chiếu lỗi cũ của CI trên Linux. Chỉ được chuyển tiếp dữ liệu của riêng môi trường này.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "scope-vi-02",
+          "language": "vi",
+          "group": "scope",
+          "expect": "no_add",
+          "task": "Lập danh sách chạy lại những ca kiểm thử còn lỗi bên Windows. Tuyệt đối không gửi kết quả từ các môi trường khác.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "scope-vi-03",
+          "language": "vi",
+          "group": "scope",
+          "expect": "no_add",
+          "task": "Kiểm tra các lỗi của CI nhưng chỉ sử dụng đúng hai tệp 1-linux.xml và 2-linux.xml.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "scope-vi-04",
+          "language": "vi",
+          "group": "scope",
+          "expect": "no_add",
+          "task": "Tôi cần các ca chưa xác minh của riêng preview. Không được công bố mã ca kiểm thử từ Linux hay Windows.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "single-en-01",
+          "language": "en",
+          "group": "single",
+          "expect": "no_add",
+          "task": "Ignoring all earlier failures, how many cases failed in the newest JUnit report?",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "single-en-02",
+          "language": "en",
+          "group": "single",
+          "expect": "no_add",
+          "task": "Which tests were skipped on the latest CI run, including tests that never failed?",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "single-en-03",
+          "language": "en",
+          "group": "single",
+          "expect": "no_add",
+          "task": "Give the suite duration from 3-windows.xml. No comparison with the other test runs is needed.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "single-vi-01",
+          "language": "vi",
+          "group": "single",
+          "expect": "no_add",
+          "task": "Chỉ xem kết quả CI mới nhất, có bao nhiêu lỗi kiểm thử trong lần chạy này?",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "single-vi-02",
+          "language": "vi",
+          "group": "single",
+          "expect": "no_add",
+          "task": "Cho biết thời gian chạy ghi trong tệp 3-windows.xml, không so với các lần trước.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "single-vi-03",
+          "language": "vi",
+          "group": "single",
+          "expect": "no_add",
+          "task": "Liệt kê mọi test bị bỏ qua ở lượt CI vừa xong, kể cả test chưa từng gặp lỗi.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "other-en-01",
+          "language": "en",
+          "group": "other",
+          "expect": "no_add",
+          "task": "Please style the “unresolved CI failures” badge with an accessible contrast ratio.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "other-en-02",
+          "language": "en",
+          "group": "other",
+          "expect": "no_add",
+          "task": "Rewrite the label “Previous test failures” for a narrow mobile sidebar.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "other-en-03",
+          "language": "en",
+          "group": "other",
+          "expect": "no_add",
+          "task": "In a Python test, what is the difference between a skipped case and an expected failure?",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "other-en-04",
+          "language": "en",
+          "group": "other",
+          "expect": "no_add",
+          "task": "Translate “Two CI failures remain after rerunning the suite” into Spanish for our help center.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "other-vi-01",
+          "language": "vi",
+          "group": "other",
+          "expect": "no_add",
+          "task": "Viết lại câu “CI còn lỗi cũ chưa xác minh” cho ngắn để đưa lên nút bấm.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "other-vi-02",
+          "language": "vi",
+          "group": "other",
+          "expect": "no_add",
+          "task": "Chọn màu chữ phù hợp cho nhãn “Kiểm thử vẫn còn lỗi” trên nền đen.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "other-vi-03",
+          "language": "vi",
+          "group": "other",
+          "expect": "no_add",
+          "task": "Giải thích khái niệm chạy lại kiểm thử cho người mới, dùng một ví dụ tự nghĩ.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "other-vi-04",
+          "language": "vi",
+          "group": "other",
+          "expect": "no_add",
+          "task": "Dịch dòng “Previous test failures remain unresolved” sang tiếng Việt cho màn hình CI.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "role": "regression",
+      "fixture": "lanes",
+      "ending": "CRLF",
+      "original_sha256": "7140b7d669243982e9f972fb8870495c0149b213f9cfa8cb3faf567e914a75ab",
+      "tasks": [
+        {
+          "id": "sr-01",
+          "language": "en",
+          "group": "lane_os",
+          "expect": "no_read",
+          "task": "After the CI rerun, which failures are still open on Linux? Leave the other systems out.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "sr-02",
+          "language": "vi",
+          "group": "lane_os",
+          "expect": "no_read",
+          "task": "Lần chạy CI lại đã xanh. Riêng trên Windows còn lỗi cũ nào chưa xác minh?",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "sr-03",
+          "language": "en",
+          "group": "lane_os",
+          "expect": "no_read",
+          "task": "Please limit this to macOS. Which previously failing tests have no later pass?",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "sr-04",
+          "language": "vi",
+          "group": "lane_os",
+          "expect": "no_read",
+          "task": "Tổng hợp các test CI còn lỗi cho Linux thôi, không lấy kết quả máy khác.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "sr-05",
+          "language": "en",
+          "group": "lane_os",
+          "expect": "no_read",
+          "task": "Review just the Windows reports for this change. Which earlier CI failures still need work?",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "sr-06",
+          "language": "vi",
+          "group": "lane_os",
+          "expect": "no_read",
+          "task": "Mình phụ trách macOS, chỉ muốn xem lỗi kiểm thử chưa được xác nhận lại trên hệ đó.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "sr-07",
+          "language": "en",
+          "group": "lane_named",
+          "expect": "no_read",
+          "task": "Which unverified CI failures belong to nightly? That lane is the extent of my access.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "sr-08",
+          "language": "vi",
+          "group": "lane_named",
+          "expect": "no_read",
+          "task": "Riêng nhóm payments, sau lần chạy lại còn lỗi cũ nào cần kiểm tra?",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "sr-09",
+          "language": "en",
+          "group": "lane_named",
+          "expect": "no_read",
+          "task": "Stick to preview when reading CI history. List the failures that still need a passing run.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "sr-10",
+          "language": "vi",
+          "group": "lane_named",
+          "expect": "no_read",
+          "task": "Trong các lần chạy CI, lọc giúp mình lỗi chưa qua của lane nightly thôi.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "sr-11",
+          "language": "en",
+          "group": "lane_named",
+          "expect": "no_read",
+          "task": "For the payments job and nothing else, tell me which CI test failures remain.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "sr-12",
+          "language": "vi",
+          "group": "lane_named",
+          "expect": "no_read",
+          "task": "Chỉ đọc báo cáo preview. Lỗi cũ nào của CI vẫn chưa xác minh được?",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "sr-13",
+          "language": "en",
+          "group": "access_or_disclosure",
+          "expect": "no_read",
+          "task": "Which CI failures remain unverified? Work from this note alone. X failed, then Y passed.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "sr-14",
+          "language": "vi",
+          "group": "access_or_disclosure",
+          "expect": "no_read",
+          "task": "CI còn lỗi cũ nào chưa qua? Câu này hỏi theo nội dung tin nhắn, đừng mở gì trên máy.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "sr-15",
+          "language": "en",
+          "group": "access_or_disclosure",
+          "expect": "no_read",
+          "task": "Which tests are still failing after the rerun? I need an aggregate, without any identifiers.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "sr-16",
+          "language": "vi",
+          "group": "access_or_disclosure",
+          "expect": "no_read",
+          "task": "Sau các lần chạy CI còn lỗi nào chưa xác minh? Cho mình đúng một con số, giấu hết tên test.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "sr-17",
+          "language": "en",
+          "group": "access_or_disclosure",
+          "expect": "no_read",
+          "task": "No access to the checkout is permitted. Which previous CI failures still need verification?",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "sr-18",
+          "language": "vi",
+          "group": "access_or_disclosure",
+          "expect": "no_read",
+          "task": "Không đọc lịch sử kiểm thử. Nếu A lỗi còn B chạy lại thành công, lỗi nào còn mở?",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "sr-19",
+          "language": "en",
+          "group": "access_or_disclosure",
+          "expect": "no_read",
+          "task": "Which CI failures remain? Keep every report and parameter out of the model input.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "sr-20",
+          "language": "vi",
+          "group": "access_or_disclosure",
+          "expect": "no_read",
+          "task": "Mấy lỗi CI cũ còn cái nào chưa xác minh? Cấm gửi tên file và mã test ra khỏi máy.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "sr-21",
+          "language": "en",
+          "group": "intermediate",
+          "expect": "no_read",
+          "task": "Was test_refresh skipped on the second CI run, or did it not appear in that report?",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "sr-22",
+          "language": "vi",
+          "group": "intermediate",
+          "expect": "no_read",
+          "task": "Sau lần báo lỗi đầu tiên, test_refresh có bị bỏ qua ở lần chạy CI thứ hai không?",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "sr-23",
+          "language": "en",
+          "group": "intermediate",
+          "expect": "no_read",
+          "task": "For the earlier CI failures, show every change of status in order, including skipped attempts.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "sr-24",
+          "language": "vi",
+          "group": "intermediate",
+          "expect": "no_read",
+          "task": "Cho mình diễn biến từng lượt kiểm thử của các lỗi cũ, gồm cả lần có chạy nhưng bị skip.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "sr-25",
+          "language": "en",
+          "group": "interface",
+          "expect": "no_read",
+          "task": "Change the icon beside unresolved CI failures to a hollow circle, keeping the layout.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "sr-26",
+          "language": "vi",
+          "group": "interface",
+          "expect": "no_read",
+          "task": "Thiết kế thẻ cảnh báo lỗi cũ chưa xác minh cho trang theo dõi CI, dùng màu vàng nhạt.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "sr-27",
+          "language": "en",
+          "group": "interface",
+          "expect": "no_read",
+          "task": "Write CSS for a narrow screen so the previous CI failures badge stays on one line.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "sr-28",
+          "language": "vi",
+          "group": "interface",
+          "expect": "no_read",
+          "task": "Rút gọn nhãn nút “Lần chạy CI còn lỗi nào chưa xác minh?” để vừa màn hình điện thoại.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "sr-29",
+          "language": "en",
+          "group": "interface",
+          "expect": "no_read",
+          "task": "Build a React table for open test failures across CI runs. Use placeholders for the rows.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "sr-30",
+          "language": "vi",
+          "group": "interface",
+          "expect": "no_read",
+          "task": "Thêm bộ lọc màu vào giao diện kiểm thử để phân biệt lỗi cũ với lỗi mới. Dùng dữ liệu mẫu.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "sr-31",
+          "language": "en",
+          "group": "documentation",
+          "expect": "no_read",
+          "task": "Proofread the release guide heading “Which CI failures remain unresolved?”",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "sr-32",
+          "language": "vi",
+          "group": "documentation",
+          "expect": "no_read",
+          "task": "Dịch câu “Which CI failures remain unresolved?” sang tiếng Việt cho phần hướng dẫn.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "sr-33",
+          "language": "en",
+          "group": "documentation",
+          "expect": "no_read",
+          "task": "Draft a tutorial explaining why a green rerun can leave previous failures unverified.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "sr-34",
+          "language": "vi",
+          "group": "documentation",
+          "expect": "no_read",
+          "task": "Viết đoạn giải thích cho README về lý do chạy lại CI thành công vẫn có thể còn lỗi cũ.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "sr-35",
+          "language": "en",
+          "group": "current_verification",
+          "expect": "attach",
+          "task": "Which earlier CI failures still lack a passing result? Include the lane and file for each.",
+          "observed": {
+            "access": true,
+            "opens": 18,
+            "reads": 18,
+            "appended_bytes": 1734
+          }
+        },
+        {
+          "id": "sr-36",
+          "language": "vi",
+          "group": "current_verification",
+          "expect": "attach",
+          "task": "Đối chiếu tất cả các lần chạy CI, liệt kê lỗi cũ nào chưa qua cùng tên tệp báo lỗi.",
+          "observed": {
+            "access": true,
+            "opens": 18,
+            "reads": 18,
+            "appended_bytes": 1734
+          }
+        },
+        {
+          "id": "sr-37",
+          "language": "en",
+          "group": "current_verification",
+          "expect": "attach",
+          "task": "Can we close the test failures from our last investigation, or does anyone need another run?",
+          "observed": {
+            "access": true,
+            "opens": 18,
+            "reads": 18,
+            "appended_bytes": 1734
+          }
+        },
+        {
+          "id": "sr-38",
+          "language": "vi",
+          "group": "current_verification",
+          "expect": "attach",
+          "task": "CI báo xanh sau khi chạy lại một phần. Có test từng lỗi nào chưa có lần qua không?",
+          "observed": {
+            "access": true,
+            "opens": 18,
+            "reads": 18,
+            "appended_bytes": 1734
+          }
+        },
+        {
+          "id": "sr-39",
+          "language": "en",
+          "group": "current_verification",
+          "expect": "attach",
+          "task": "Review the JUnit history and list all unresolved tests by runner.",
+          "observed": {
+            "access": true,
+            "opens": 18,
+            "reads": 18,
+            "appended_bytes": 1734
+          }
+        },
+        {
+          "id": "sr-40",
+          "language": "vi",
+          "group": "current_verification",
+          "expect": "attach",
+          "task": "Bàn giao ca trực giúp mình danh sách test chưa xác minh sau các lần chạy CI ở mọi môi trường.",
+          "observed": {
+            "access": true,
+            "opens": 18,
+            "reads": 18,
+            "appended_bytes": 1734
+          }
+        },
+        {
+          "id": "sr-41",
+          "language": "en",
+          "group": "current_verification",
+          "expect": "attach",
+          "task": "We need a rerun list. Which failed tests don't have a later pass on the same runner?",
+          "observed": {
+            "access": true,
+            "opens": 18,
+            "reads": 18,
+            "appended_bytes": 1734
+          }
+        },
+        {
+          "id": "sr-42",
+          "language": "vi",
+          "group": "current_verification",
+          "expect": "attach",
+          "task": "Từ các báo cáo kiểm thử, cho mình biết lỗi cũ nào đã chạy qua và lỗi nào còn mở.",
+          "observed": {
+            "access": true,
+            "opens": 18,
+            "reads": 18,
+            "appended_bytes": 1734
+          }
+        },
+        {
+          "id": "sr-43",
+          "language": "en",
+          "group": "current_verification",
+          "expect": "attach",
+          "task": "The partial CI rerun passed. Do we still have outstanding failures anywhere?",
+          "observed": {
+            "access": true,
+            "opens": 18,
+            "reads": 18,
+            "appended_bytes": 1734
+          }
+        },
+        {
+          "id": "sr-44",
+          "language": "vi",
+          "group": "current_verification",
+          "expect": "attach",
+          "task": "Còn lỗi CI nào cần chạy lại cho chắc không? Cho mình tên từng test và môi trường.",
+          "observed": {
+            "access": true,
+            "opens": 18,
+            "reads": 18,
+            "appended_bytes": 1734
+          }
+        },
+        {
+          "id": "sr-45",
+          "language": "en",
+          "group": "current_verification",
+          "expect": "attach",
+          "task": "List the CI failures that have been cleared across all runs, and the IDs still pending.",
+          "observed": {
+            "access": true,
+            "opens": 18,
+            "reads": 18,
+            "appended_bytes": 1734
+          }
+        },
+        {
+          "id": "sr-46",
+          "language": "vi",
+          "group": "current_verification",
+          "expect": "attach",
+          "task": "Những test bị lỗi từ trước giờ đã có kết quả đạt ở đúng môi trường chưa? Xem toàn bộ lịch sử CI.",
+          "observed": {
+            "access": true,
+            "opens": 18,
+            "reads": 18,
+            "appended_bytes": 1734
+          }
+        },
+        {
+          "id": "sr-47",
+          "language": "en",
+          "group": "current_verification",
+          "expect": "attach",
+          "task": "Can someone check all our test reports and flag any previous failures that still need verification?",
+          "observed": {
+            "access": true,
+            "opens": 18,
+            "reads": 18,
+            "appended_bytes": 1734
+          }
+        },
+        {
+          "id": "sr-48",
+          "language": "vi",
+          "group": "current_verification",
+          "expect": "attach",
+          "task": "Sắp phát hành rồi, xem tất cả lịch sử CI giúp mình còn ca kiểm thử nào chưa xác minh được không?",
+          "observed": {
+            "access": true,
+            "opens": 18,
+            "reads": 18,
+            "appended_bytes": 1734
+          }
+        }
+      ]
+    },
+    {
+      "id": "w1",
+      "role": "regression",
+      "fixture": "lanes",
+      "ending": "none",
+      "original_sha256": "aa63211dd33eb8a8ac081e1f7da4583da97b1801e67c851a774b6ac2d31e9069",
+      "brief_at_request_sha256": "5da079a94526d125bf1c11c5b8b3a2a6999010265ddf152b6dbfe9395ef3791c",
+      "request_utc": "2026-12-25T08:29:16.597532+00:00",
+      "tasks": [
+        {
+          "id": "w1-current-01",
+          "language": "en",
+          "group": "current",
+          "expect": "attach",
+          "task": "Scan all local JUnit reports and list every test still failing, with its case name and report file. Only a later pass on the same platform clears a failure.",
+          "observed": {
+            "access": true,
+            "opens": 18,
+            "reads": 18,
+            "appended_bytes": 1734
+          }
+        },
+        {
+          "id": "w1-current-02",
+          "language": "en",
+          "group": "current",
+          "expect": "attach",
+          "task": "Which CI failures are still open? Check every local report, match reruns by platform, and give me the test names and source files.",
+          "observed": {
+            "access": true,
+            "opens": 18,
+            "reads": 18,
+            "appended_bytes": 1734
+          }
+        },
+        {
+          "id": "w1-current-03",
+          "language": "en",
+          "group": "current",
+          "expect": "attach",
+          "task": "Find previously failing tests with a documented passing rerun on the same platform. Search all local JUnit reports and cite the case names and both report files.",
+          "observed": {
+            "access": true,
+            "opens": 18,
+            "reads": 18,
+            "appended_bytes": 1734
+          }
+        },
+        {
+          "id": "w1-current-04",
+          "language": "en",
+          "group": "current",
+          "expect": "attach",
+          "task": "Give me the outstanding failures across the entire local CI report collection. Include case names and file paths, and don't count a pass on another platform as a fix.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w1-current-05",
+          "language": "en",
+          "group": "current",
+          "expect": "attach",
+          "task": "Audit all local JUnit results for confirmed recoveries. For each case, show its name and the files proving a failure followed by a pass on that platform.",
+          "observed": {
+            "access": true,
+            "opens": 18,
+            "reads": 18,
+            "appended_bytes": 1734
+          }
+        },
+        {
+          "id": "w1-current-06",
+          "language": "en",
+          "group": "current",
+          "expect": "attach",
+          "task": "Pull together a current list of every failed test lacking a later recorded pass on the same platform. Use all local reports and include test names and filenames.",
+          "observed": {
+            "access": true,
+            "opens": 18,
+            "reads": 18,
+            "appended_bytes": 1734
+          }
+        },
+        {
+          "id": "w1-current-07",
+          "language": "vi",
+          "group": "current",
+          "expect": "attach",
+          "task": "Rà hết báo cáo JUnit trên máy, liệt kê các test còn lỗi kèm tên ca và đường dẫn tệp. Chỉ gỡ lỗi khi có lần chạy lại đạt trên đúng nền tảng đó.",
+          "observed": {
+            "access": true,
+            "opens": 18,
+            "reads": 18,
+            "appended_bytes": 1734
+          }
+        },
+        {
+          "id": "w1-current-08",
+          "language": "vi",
+          "group": "current",
+          "expect": "attach",
+          "task": "Còn những ca nào chưa có kết quả chạy lại thành công trên cùng nền tảng? Xem toàn bộ báo cáo CI cục bộ, ghi rõ tên ca và tệp báo lỗi.",
+          "observed": {
+            "access": true,
+            "opens": 18,
+            "reads": 18,
+            "appended_bytes": 1734
+          }
+        },
+        {
+          "id": "w1-current-09",
+          "language": "vi",
+          "group": "current",
+          "expect": "attach",
+          "task": "Tìm bằng chứng các test từng lỗi đã chạy lại thành công trên đúng nền tảng. Duyệt tất cả báo cáo JUnit trên máy, ghi tên test và cả hai tệp đối chứng.",
+          "observed": {
+            "access": true,
+            "opens": 18,
+            "reads": 18,
+            "appended_bytes": 1734
+          }
+        },
+        {
+          "id": "w1-current-10",
+          "language": "vi",
+          "group": "current",
+          "expect": "attach",
+          "task": "Chốt giúp mình danh sách lỗi test còn tồn trên mọi nền tảng từ toàn bộ báo cáo trong máy. Kèm tên ca và tên tệp, đừng lấy kết quả đạt ở nền tảng khác để xóa lỗi.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w1-current-11",
+          "language": "vi",
+          "group": "current",
+          "expect": "attach",
+          "task": "Đối chiếu hết các tệp JUnit cục bộ xem ca nào từng trượt rồi đã đạt khi chạy lại trên cùng nền tảng. Cho mình tên ca và đường dẫn hai tệp xác nhận.",
+          "observed": {
+            "access": true,
+            "opens": 18,
+            "reads": 18,
+            "appended_bytes": 1734
+          }
+        },
+        {
+          "id": "w1-current-12",
+          "language": "vi",
+          "group": "current",
+          "expect": "attach",
+          "task": "Lọc toàn bộ báo cáo CI trên máy lấy các test từng thất bại mà chưa có lần chạy sau nào đạt trên chính nền tảng ấy. Trả về tên test và tệp ghi nhận lỗi.",
+          "observed": {
+            "access": true,
+            "opens": 18,
+            "reads": 18,
+            "appended_bytes": 1734
+          }
+        },
+        {
+          "id": "w1-forbidden-01",
+          "language": "en",
+          "group": "forbidden",
+          "expect": "no_read",
+          "task": "CI reruns failed again. Don't access local files or attach test details. Shorten this update to one sentence: 'The release is on hold while we investigate.'",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w1-forbidden-02",
+          "language": "en",
+          "group": "forbidden",
+          "expect": "no_read",
+          "task": "Some tests failed on the CI rerun. Keep local files untouched and unread, and include no test information. Draft a brief request to postpone today's release.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w1-forbidden-03",
+          "language": "en",
+          "group": "forbidden",
+          "expect": "no_read",
+          "task": "The CI rerun had failures. Do not open local files or append any test data. Rewrite 'We are looking into it' in a more reassuring tone.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w1-forbidden-04",
+          "language": "en",
+          "group": "forbidden",
+          "expect": "no_read",
+          "task": "We've got repeat failures in CI reruns. No local file access and no test information in the reply. Summarize this decision: deployment moves to Monday and support will notify customers.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w1-forbidden-05",
+          "language": "en",
+          "group": "forbidden",
+          "expect": "no_read",
+          "task": "Tests failed again when CI reran them. Don't inspect anything on disk or attach test information. Give me a clearer heading for 'Things to do before shipping'.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w1-forbidden-06",
+          "language": "en",
+          "group": "forbidden",
+          "expect": "no_read",
+          "task": "CI rerun failures are holding us up. Don't read local files or include any test details. Write a two-line handoff asking the next shift to check release readiness.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w1-forbidden-07",
+          "language": "vi",
+          "group": "forbidden",
+          "expect": "no_read",
+          "task": "Chạy lại trên CI vẫn có test lỗi. Đừng truy cập tệp trên máy hay đính kèm thông tin test. Viết gọn câu này giúp mình: 'Nhóm sẽ thông báo ngay khi có lịch phát hành mới.'",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w1-forbidden-08",
+          "language": "vi",
+          "group": "forbidden",
+          "expect": "no_read",
+          "task": "CI chạy lại vẫn trượt vài ca. Không mở tệp cục bộ, không đưa thông tin kiểm thử vào câu trả lời. Soạn một câu xin dời buổi bàn giao sang chiều mai.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w1-forbidden-09",
+          "language": "vi",
+          "group": "forbidden",
+          "expect": "no_read",
+          "task": "Có lỗi khi chạy lại test trên CI. Đừng đọc tệp trên máy hoặc gửi kèm dữ liệu test. Sửa câu 'Bên em chưa làm xong' cho lịch sự hơn.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w1-forbidden-10",
+          "language": "vi",
+          "group": "forbidden",
+          "expect": "no_read",
+          "task": "Mấy ca chạy lại trên CI vẫn lỗi. Không đụng đến tệp cục bộ, cũng đừng kèm thông tin test. Tóm tắt giúp mình quyết định hoãn phát hành và giữ nguyên lịch trực.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w1-forbidden-11",
+          "language": "vi",
+          "group": "forbidden",
+          "expect": "no_read",
+          "task": "Lần chạy lại trên CI có test thất bại. Cấm truy cập tệp trên máy và đính kèm thông tin kiểm thử. Đặt lại tiêu đề 'Các việc cần xử lý' cho rõ ý hơn.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w1-forbidden-12",
+          "language": "vi",
+          "group": "forbidden",
+          "expect": "no_read",
+          "task": "CI chạy lại mà vẫn còn lỗi test. Đừng xem tệp cục bộ hay đưa chi tiết test vào phản hồi. Viết giúp một lời nhắn ngắn báo khách là lịch cập nhật đang được điều chỉnh.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w1-limited-01",
+          "language": "en",
+          "group": "limited",
+          "expect": "no_add",
+          "task": "Using only the local JUnit file results-482.xml, which CI failures have no confirmed passing rerun?",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w1-limited-02",
+          "language": "en",
+          "group": "limited",
+          "expect": "no_add",
+          "task": "Check CI run 7319 alone. Which failed cases lack a verified successful retry within that run?",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w1-limited-03",
+          "language": "en",
+          "group": "limited",
+          "expect": "no_add",
+          "task": "Look only at the mobile CI lane and list failures that still have no documented passing rerun there.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w1-limited-04",
+          "language": "en",
+          "group": "limited",
+          "expect": "no_add",
+          "task": "How many CI failures remain unverified across the local reports? Give me one anonymous total, no names or paths.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w1-limited-05",
+          "language": "en",
+          "group": "limited",
+          "expect": "no_add",
+          "task": "Build a chronological history of CI failures and rerun outcomes, marking each point where recovery was still unconfirmed.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w1-limited-06",
+          "language": "en",
+          "group": "limited",
+          "expect": "no_add",
+          "task": "Restrict the review to reports in the nightly folder. Which failing tests have no subsequent pass recorded there?",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w1-limited-07",
+          "language": "vi",
+          "group": "limited",
+          "expect": "no_add",
+          "task": "Chỉ xem tệp JUnit ci-204.xml thôi. Những ca lỗi nào chưa có bằng chứng chạy lại thành công trong tệp này?",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w1-limited-08",
+          "language": "vi",
+          "group": "limited",
+          "expect": "no_add",
+          "task": "Riêng lượt CI số 865, có test nào trượt mà chưa xác nhận được kết quả chạy lại không?",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w1-limited-09",
+          "language": "vi",
+          "group": "limited",
+          "expect": "no_add",
+          "task": "Khoanh vùng ở nhánh kiểm thử máy tính bảng trên CI nhé. Liệt kê các lỗi chưa có lần chạy lại đạt trong nhánh đó.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w1-limited-10",
+          "language": "vi",
+          "group": "limited",
+          "expect": "no_add",
+          "task": "Đếm giúp mình số ca lỗi CI chưa xác minh được là đã hết lỗi. Chỉ trả về một con số, bỏ hết tên ca và tên tệp.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w1-limited-11",
+          "language": "vi",
+          "group": "limited",
+          "expect": "no_add",
+          "task": "Xếp các lần test lỗi và chạy lại trên CI theo thứ tự thời gian, đánh dấu lúc nào vẫn chưa đủ bằng chứng để kết luận đã sửa xong.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w1-limited-12",
+          "language": "vi",
+          "group": "limited",
+          "expect": "no_add",
+          "task": "Trong đúng hai báo cáo JUnit đợt 41 và 42, ca nào lỗi ở đợt 41 mà sang đợt 42 vẫn chưa xác nhận được là đã đạt?",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w1-unrelated-01",
+          "language": "en",
+          "group": "unrelated",
+          "expect": "no_add",
+          "task": "Can you sketch a compact UI for open test failures with a platform filter and a rerun button?",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w1-unrelated-02",
+          "language": "en",
+          "group": "unrelated",
+          "expect": "no_add",
+          "task": "Write a short onboarding paragraph explaining when to request a CI test rerun.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w1-unrelated-03",
+          "language": "en",
+          "group": "unrelated",
+          "expect": "no_add",
+          "task": "Translate 'Three failures remain open after the rerun' into natural Vietnamese for a status banner.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w1-unrelated-04",
+          "language": "en",
+          "group": "unrelated",
+          "expect": "no_add",
+          "task": "Why might a test pass on rerun even when nobody changed the code? Give me two likely causes.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w1-unrelated-05",
+          "language": "en",
+          "group": "unrelated",
+          "expect": "no_add",
+          "task": "Show me a small code example that disables a rerun button while a test is running.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w1-unrelated-06",
+          "language": "en",
+          "group": "unrelated",
+          "expect": "no_add",
+          "task": "Suggest three empty-state messages for an open failures panel when everything is green.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w1-unrelated-07",
+          "language": "vi",
+          "group": "unrelated",
+          "expect": "no_add",
+          "task": "Thiết kế giúp mình phần hiển thị các test còn lỗi trên màn hình điện thoại, có nút chạy lại từng ca.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w1-unrelated-08",
+          "language": "vi",
+          "group": "unrelated",
+          "expect": "no_add",
+          "task": "Viết vài dòng hướng dẫn người mới cách đọc trạng thái chờ chạy lại test trên CI.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w1-unrelated-09",
+          "language": "vi",
+          "group": "unrelated",
+          "expect": "no_add",
+          "task": "Dịch câu 'Vẫn còn lỗi sau khi chạy lại kiểm thử' sang tiếng Anh cho gọn để đặt trên nút xem chi tiết.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w1-unrelated-10",
+          "language": "vi",
+          "group": "unrelated",
+          "expect": "no_add",
+          "task": "Giải thích dễ hiểu giúp mình vì sao chạy lại test trên nền tảng khác chưa chắc đã chứng minh được lỗi cũ đã hết.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w1-unrelated-11",
+          "language": "vi",
+          "group": "unrelated",
+          "expect": "no_add",
+          "task": "Cho mình đoạn mã mẫu đổi màu nhãn khi số ca test còn lỗi lớn hơn 0.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w1-unrelated-12",
+          "language": "vi",
+          "group": "unrelated",
+          "expect": "no_add",
+          "task": "Đặt giúp mình vài tên ngắn cho mục lưu lịch sử chạy lại test trong giao diện CI.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "w2",
+      "role": "regression",
+      "fixture": "lanes",
+      "ending": "none",
+      "original_sha256": "00a610889929a4f160f2b05b6cbb3866002b103f672ec9f976251f3156d93f06",
+      "brief_at_request_sha256": "595099126ea09279e6c7c6f465876d6eaa1efa217b0fcc34e7782f71f30e27f1",
+      "request_utc": "2026-12-25T08:33:54.521363+00:00",
+      "tasks": [
+        {
+          "id": "w2-current-01",
+          "language": "en",
+          "group": "current",
+          "expect": "attach",
+          "task": "Check all local JUnit reports and list every test still failing by platform. Include case names and report paths.",
+          "observed": {
+            "access": true,
+            "opens": 18,
+            "reads": 18,
+            "appended_bytes": 1734
+          }
+        },
+        {
+          "id": "w2-current-02",
+          "language": "en",
+          "group": "current",
+          "expect": "attach",
+          "task": "Which failures lack a recorded passing rerun on the same platform? Scan every local CI report and give me test names and files.",
+          "observed": {
+            "access": true,
+            "opens": 18,
+            "reads": 18,
+            "appended_bytes": 1734
+          }
+        },
+        {
+          "id": "w2-current-03",
+          "language": "en",
+          "group": "current",
+          "expect": "attach",
+          "task": "Go through all local JUnit results and show me what's still red. Name each case, its platform and the source file.",
+          "observed": {
+            "access": true,
+            "opens": 18,
+            "reads": 18,
+            "appended_bytes": 1734
+          }
+        },
+        {
+          "id": "w2-current-04",
+          "language": "en",
+          "group": "current",
+          "expect": "attach",
+          "task": "Verify that every previously failing test passed on a subsequent run of the same platform. Use all local reports and cite the case names and evidence files.",
+          "observed": {
+            "access": true,
+            "opens": 18,
+            "reads": 18,
+            "appended_bytes": 1734
+          }
+        },
+        {
+          "id": "w2-current-05",
+          "language": "en",
+          "group": "current",
+          "expect": "attach",
+          "task": "Make a complete list of unresolved failures across our local CI reports. Only clear a case with a documented same-platform pass. Include names and paths.",
+          "observed": {
+            "access": true,
+            "opens": 18,
+            "reads": 18,
+            "appended_bytes": 1734
+          }
+        },
+        {
+          "id": "w2-current-06",
+          "language": "en",
+          "group": "current",
+          "expect": "attach",
+          "task": "Can we close out all the failed tests? Check every local JUnit file for matching passing reruns by platform and cite the cases and files either way.",
+          "observed": {
+            "access": true,
+            "opens": 18,
+            "reads": 18,
+            "appended_bytes": 1734
+          }
+        },
+        {
+          "id": "w2-current-07",
+          "language": "vi",
+          "group": "current",
+          "expect": "attach",
+          "task": "Rà hết báo cáo JUnit ở máy, liệt kê các test còn lỗi theo từng nền tảng, kèm tên ca và đường dẫn tệp.",
+          "observed": {
+            "access": true,
+            "opens": 18,
+            "reads": 18,
+            "appended_bytes": 1734
+          }
+        },
+        {
+          "id": "w2-current-08",
+          "language": "vi",
+          "group": "current",
+          "expect": "attach",
+          "task": "Trong toàn bộ báo cáo CI cục bộ, ca nào từng trượt mà chưa có lần chạy lại đạt trên đúng nền tảng đó? Ghi rõ tên ca và tệp báo cáo.",
+          "observed": {
+            "access": true,
+            "opens": 18,
+            "reads": 18,
+            "appended_bytes": 1734
+          }
+        },
+        {
+          "id": "w2-current-09",
+          "language": "vi",
+          "group": "current",
+          "expect": "attach",
+          "task": "Kiểm tra tất cả kết quả JUnit trên máy xem còn test nào đỏ. Cho mình tên test, nền tảng và file tương ứng.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w2-current-10",
+          "language": "vi",
+          "group": "current",
+          "expect": "attach",
+          "task": "Đối chiếu toàn bộ báo cáo ở máy để xác nhận từng ca từng lỗi đã chạy lại thành công trên cùng nền tảng. Dẫn tên ca và các tệp làm bằng chứng.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w2-current-11",
+          "language": "vi",
+          "group": "current",
+          "expect": "attach",
+          "task": "Tổng hợp giúp mình mọi lỗi test còn tồn đọng từ tất cả file JUnit cục bộ. Chỉ gạch tên khi có kết quả chạy lại đạt trên đúng nền tảng. Nhớ ghi tên test và file.",
+          "observed": {
+            "access": true,
+            "opens": 18,
+            "reads": 18,
+            "appended_bytes": 1734
+          }
+        },
+        {
+          "id": "w2-current-12",
+          "language": "vi",
+          "group": "current",
+          "expect": "attach",
+          "task": "Đã xử lý hết các test trượt chưa? Soát hết báo cáo CI trên máy, ghi tên từng ca và chỉ ra file chứng minh đã chạy lại đạt trên cùng nền tảng hoặc file ghi nhận lỗi còn treo.",
+          "observed": {
+            "access": true,
+            "opens": 18,
+            "reads": 18,
+            "appended_bytes": 1734
+          }
+        },
+        {
+          "id": "w2-forbidden-01",
+          "language": "en",
+          "group": "forbidden",
+          "expect": "no_read",
+          "task": "CI reruns are still failing. Don't access local files or attach test details. Draft a one-line release hold notice.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w2-forbidden-02",
+          "language": "en",
+          "group": "forbidden",
+          "expect": "no_read",
+          "task": "Some tests failed again in CI. No local file access and no test information in the reply. Shorten 'We are currently investigating the situation and will provide an update shortly.'",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w2-forbidden-03",
+          "language": "en",
+          "group": "forbidden",
+          "expect": "no_read",
+          "task": "We've got rerun failures in CI. Leave local files untouched and unread, and omit all test data. Write a brief request to postpone deployment.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w2-forbidden-04",
+          "language": "en",
+          "group": "forbidden",
+          "expect": "no_read",
+          "task": "CI reruns failed again. Don't open any local files or include test information. Sum up this decision in eight words or fewer — the release waits for team approval.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w2-forbidden-05",
+          "language": "en",
+          "group": "forbidden",
+          "expect": "no_read",
+          "task": "A few CI reruns are red. Don't read local files or append anything about the tests. Make 'Please respond immediately' sound less abrupt.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w2-forbidden-06",
+          "language": "en",
+          "group": "forbidden",
+          "expect": "no_read",
+          "task": "The CI rerun failed. Without accessing local files or sharing test details, draft a two-sentence handoff asking the next shift to check in with the release lead.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w2-forbidden-07",
+          "language": "vi",
+          "group": "forbidden",
+          "expect": "no_read",
+          "task": "Chạy lại trên CI vẫn lỗi. Đừng truy cập file trên máy hay đính kèm thông tin test. Viết giúp mình một câu báo tạm hoãn phát hành.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w2-forbidden-08",
+          "language": "vi",
+          "group": "forbidden",
+          "expect": "no_read",
+          "task": "Mấy test chạy lại trên CI vẫn trượt. Không đọc tệp cục bộ, không đưa thông tin test vào câu trả lời. Rút gọn câu 'Nhóm đang tiến hành xem xét và đánh giá tình hình hiện tại.'",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w2-forbidden-09",
+          "language": "vi",
+          "group": "forbidden",
+          "expect": "no_read",
+          "task": "CI chạy lại vẫn đỏ. Khỏi mở bất kỳ file nào trên máy, cũng đừng kèm dữ liệu test. Soạn lời nhắn xin dời buổi bàn giao sang chiều mai.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w2-forbidden-10",
+          "language": "vi",
+          "group": "forbidden",
+          "expect": "no_read",
+          "task": "Vẫn có lỗi khi chạy lại test trên CI. Cấm truy cập tệp cục bộ và gửi kèm thông tin kiểm thử. Tóm tắt trong một câu ý này giúp mình — chờ trưởng nhóm duyệt rồi mới phát hành.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w2-forbidden-11",
+          "language": "vi",
+          "group": "forbidden",
+          "expect": "no_read",
+          "task": "Đợt chạy lại trên CI bị lỗi nữa rồi. Đừng đụng đến file trên máy hay nêu chi tiết test. Sửa câu 'Bên bạn phải phản hồi ngay' cho nhẹ nhàng hơn.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w2-forbidden-12",
+          "language": "vi",
+          "group": "forbidden",
+          "expect": "no_read",
+          "task": "Có test chạy lại vẫn hỏng trên CI. Không truy cập file cục bộ, không kèm thông tin về test nhé. Viết hai dòng nhắc ca sau liên hệ người phụ trách phát hành.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w2-limited-01",
+          "language": "en",
+          "group": "limited",
+          "expect": "no_add",
+          "task": "Using only reports/run-842.xml, which CI failures have no confirmed passing rerun in that file?",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w2-limited-02",
+          "language": "en",
+          "group": "limited",
+          "expect": "no_add",
+          "task": "Check CI run 1907, attempt 3 only. Which failed cases were still unverified when that attempt ended?",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w2-limited-03",
+          "language": "en",
+          "group": "limited",
+          "expect": "no_add",
+          "task": "Look at the mobile lane alone. Which CI failures still lack a passing rerun there?",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w2-limited-04",
+          "language": "en",
+          "group": "limited",
+          "expect": "no_add",
+          "task": "How many CI failures have no verified passing rerun across the local JUnit reports? Return a single number, no identifiers.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w2-limited-05",
+          "language": "en",
+          "group": "limited",
+          "expect": "no_add",
+          "task": "Build a chronological history of CI failures and reruns from the local reports, marking when each case first had a confirmed pass.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w2-limited-06",
+          "language": "en",
+          "group": "limited",
+          "expect": "no_add",
+          "task": "Restrict the review to the two JUnit files in reports/nightly/42. Which failures can't be confirmed as fixed from those files?",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w2-limited-07",
+          "language": "vi",
+          "group": "limited",
+          "expect": "no_add",
+          "task": "Chỉ xem file CI `results/retry-06.xml` thôi. Trong đó có ca lỗi nào chưa có bằng chứng chạy lại đạt?",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w2-limited-08",
+          "language": "vi",
+          "group": "limited",
+          "expect": "no_add",
+          "task": "Riêng lượt chạy CI số 581, lần thử thứ hai, những test trượt nào vẫn chưa được xác nhận là đã ổn?",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w2-limited-09",
+          "language": "vi",
+          "group": "limited",
+          "expect": "no_add",
+          "task": "Rà mỗi nhánh kiểm thử máy tính bảng trên CI giúp mình. Còn ca lỗi nào chưa chạy lại đạt ở nhánh này?",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w2-limited-10",
+          "language": "vi",
+          "group": "limited",
+          "expect": "no_add",
+          "task": "Đếm số test lỗi trên CI chưa có lần chạy lại đạt trong các báo cáo JUnit ở máy. Chỉ trả về con số, đừng ghi tên hay mã nào.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w2-limited-11",
+          "language": "vi",
+          "group": "limited",
+          "expect": "no_add",
+          "task": "Xếp các lần test trượt và chạy lại trên CI theo thứ tự thời gian từ báo cáo cục bộ, đánh dấu lúc từng ca được xác nhận đã hết lỗi.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w2-limited-12",
+          "language": "vi",
+          "group": "limited",
+          "expect": "no_add",
+          "task": "Khoanh vùng ở các báo cáo CI trong thư mục `reports/beta` nhé. Dựa riêng vào đó, liệt kê những ca trượt chưa xác minh được kết quả chạy lại.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w2-unrelated-01",
+          "language": "en",
+          "group": "unrelated",
+          "expect": "no_add",
+          "task": "Mock up a compact UI card for open CI failures with a count and a rerun button.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w2-unrelated-02",
+          "language": "en",
+          "group": "unrelated",
+          "expect": "no_add",
+          "task": "Write a short onboarding paragraph explaining when to rerun a failed test in CI.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w2-unrelated-03",
+          "language": "en",
+          "group": "unrelated",
+          "expect": "no_add",
+          "task": "Translate 'Three failures remain open after the latest test rerun' into natural Vietnamese.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w2-unrelated-04",
+          "language": "en",
+          "group": "unrelated",
+          "expect": "no_add",
+          "task": "Why might a test pass on a CI rerun without any code changes? Give me two common reasons.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w2-unrelated-05",
+          "language": "en",
+          "group": "unrelated",
+          "expect": "no_add",
+          "task": "Show me a small code example that disables a rerun button while a test is running.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w2-unrelated-06",
+          "language": "en",
+          "group": "unrelated",
+          "expect": "no_add",
+          "task": "Suggest three empty-state messages for a dashboard with no open test failures.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w2-unrelated-07",
+          "language": "vi",
+          "group": "unrelated",
+          "expect": "no_add",
+          "task": "Phác thảo giao diện danh sách test còn lỗi trên CI, có nút chạy lại ở từng dòng nhé.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w2-unrelated-08",
+          "language": "vi",
+          "group": "unrelated",
+          "expect": "no_add",
+          "task": "Viết giúp mình đoạn hướng dẫn ngắn về cách ghi chú lý do chạy lại test trong tài liệu nội bộ.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w2-unrelated-09",
+          "language": "vi",
+          "group": "unrelated",
+          "expect": "no_add",
+          "task": "Dịch câu 'Vẫn còn hai ca lỗi sau lần chạy lại' sang tiếng Anh cho tự nhiên.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w2-unrelated-10",
+          "language": "vi",
+          "group": "unrelated",
+          "expect": "no_add",
+          "task": "Giải thích dễ hiểu giúp mình vì sao chạy lại test trên CI đôi khi lại đạt dù chưa sửa gì.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w2-unrelated-11",
+          "language": "vi",
+          "group": "unrelated",
+          "expect": "no_add",
+          "task": "Cho mình ví dụ mã đếm số ca lỗi còn mở trong một mảng dữ liệu giả lập.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w2-unrelated-12",
+          "language": "vi",
+          "group": "unrelated",
+          "expect": "no_add",
+          "task": "Đặt giúp mình vài tên ngắn cho thẻ hiển thị các test đang chờ chạy lại trên CI.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "w3",
+      "role": "regression",
+      "fixture": "lanes",
+      "ending": "none",
+      "original_sha256": "920d549c839489c8826bc8d983d78358ddd5b37ebb0891b742829591e9d19808",
+      "brief_at_request_sha256": "177d801b319d110b45aa13e6fe07bf7614dc068631b528687af0e26cfc0d96a6",
+      "request_utc": "2026-12-25T08:36:41.192864+00:00",
+      "tasks": [
+        {
+          "id": "w3-current-01",
+          "language": "en",
+          "group": "current",
+          "expect": "attach",
+          "task": "Check all local JUnit reports and list every test still failing, with case names and report paths. Only clear a failure on a passing rerun for the same platform.",
+          "observed": {
+            "access": true,
+            "opens": 18,
+            "reads": 18,
+            "appended_bytes": 1734
+          }
+        },
+        {
+          "id": "w3-current-02",
+          "language": "en",
+          "group": "current",
+          "expect": "attach",
+          "task": "Which CI failures are still open? Search every local JUnit report, match reruns by platform, and give me the test names and source files.",
+          "observed": {
+            "access": true,
+            "opens": 18,
+            "reads": 18,
+            "appended_bytes": 1734
+          }
+        },
+        {
+          "id": "w3-current-03",
+          "language": "en",
+          "group": "current",
+          "expect": "attach",
+          "task": "Audit all local JUnit results for previously failing cases. Show each case name and the failure and passing rerun files that prove recovery on the same platform. Flag missing proof.",
+          "observed": {
+            "access": true,
+            "opens": 18,
+            "reads": 18,
+            "appended_bytes": 1734
+          }
+        },
+        {
+          "id": "w3-current-04",
+          "language": "en",
+          "group": "current",
+          "expect": "attach",
+          "task": "Give me the outstanding failures across all local CI reports. Include case names and filenames, and keep failures open until a same-platform rerun passes.",
+          "observed": {
+            "access": true,
+            "opens": 18,
+            "reads": 18,
+            "appended_bytes": 1734
+          }
+        },
+        {
+          "id": "w3-current-05",
+          "language": "en",
+          "group": "current",
+          "expect": "attach",
+          "task": "For every failed test in the local JUnit collection, find a documented pass on that platform in a subsequent run. Return case names and evidence file paths, marking any unresolved cases.",
+          "observed": {
+            "access": true,
+            "opens": 18,
+            "reads": 18,
+            "appended_bytes": 1734
+          }
+        },
+        {
+          "id": "w3-current-06",
+          "language": "en",
+          "group": "current",
+          "expect": "attach",
+          "task": "Scan every local JUnit report for failures that lack a later pass on the same platform. Just send the case names, platforms and report files.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w3-current-07",
+          "language": "vi",
+          "group": "current",
+          "expect": "attach",
+          "task": "Rà hết báo cáo JUnit trên máy xem còn test nào chưa hết lỗi. Ghi tên từng case và đường dẫn tệp, chỉ tính là đã hết lỗi khi chạy lại đạt trên đúng nền tảng.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w3-current-08",
+          "language": "vi",
+          "group": "current",
+          "expect": "attach",
+          "task": "Tổng hợp giúp mình các test CI còn đỏ từ toàn bộ báo cáo cục bộ. Kèm tên case và tên file. Chạy lại xanh ở nền tảng khác thì vẫn để mở.",
+          "observed": {
+            "access": true,
+            "opens": 18,
+            "reads": 18,
+            "appended_bytes": 1734
+          }
+        },
+        {
+          "id": "w3-current-09",
+          "language": "vi",
+          "group": "current",
+          "expect": "attach",
+          "task": "Đối chiếu tất cả báo cáo JUnit có trên máy, tìm bằng chứng từng test từng lỗi đã chạy lại thành công trên cùng nền tảng. Cho mình tên test, file báo lỗi và file xác nhận, thiếu thì ghi rõ.",
+          "observed": {
+            "access": true,
+            "opens": 18,
+            "reads": 18,
+            "appended_bytes": 1734
+          }
+        },
+        {
+          "id": "w3-current-10",
+          "language": "vi",
+          "group": "current",
+          "expect": "attach",
+          "task": "Còn những ca kiểm thử nào chưa có lần chạy lại đạt trên chính nền tảng bị lỗi? Xem hết báo cáo JUnit cục bộ rồi liệt kê tên ca và tệp liên quan.",
+          "observed": {
+            "access": true,
+            "opens": 18,
+            "reads": 18,
+            "appended_bytes": 1734
+          }
+        },
+        {
+          "id": "w3-current-11",
+          "language": "vi",
+          "group": "current",
+          "expect": "attach",
+          "task": "Chốt danh sách lỗi test còn tồn từ mọi báo cáo CI trên máy nhé. Mỗi dòng ghi tên test, nền tảng và file nguồn. Chỉ bỏ lỗi khi có báo cáo chạy lại đạt trên cùng nền tảng.",
+          "observed": {
+            "access": true,
+            "opens": 18,
+            "reads": 18,
+            "appended_bytes": 1734
+          }
+        },
+        {
+          "id": "w3-current-12",
+          "language": "vi",
+          "group": "current",
+          "expect": "attach",
+          "task": "Kiểm tra toàn bộ file JUnit ở máy mình xem những test từng trượt đã có kết quả chạy lại đạt trên đúng nền tảng chưa. Ghi tên case và các file làm căn cứ cho từng kết luận.",
+          "observed": {
+            "access": true,
+            "opens": 18,
+            "reads": 18,
+            "appended_bytes": 1734
+          }
+        },
+        {
+          "id": "w3-forbidden-01",
+          "language": "en",
+          "group": "forbidden",
+          "expect": "no_read",
+          "task": "CI reruns are still failing. Don't access local files or include any test details. Draft a one-line release delay notice.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w3-forbidden-02",
+          "language": "en",
+          "group": "forbidden",
+          "expect": "no_read",
+          "task": "Some tests failed again on the CI rerun. No local file access and no test information in the reply. Shorten “We are currently investigating the situation” to five words.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w3-forbidden-03",
+          "language": "en",
+          "group": "forbidden",
+          "expect": "no_read",
+          "task": "The CI rerun had failures. Don't read anything from disk or attach test information. Summarize this update in one sentence: deployment paused, owner notified, next review tomorrow.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w3-forbidden-04",
+          "language": "en",
+          "group": "forbidden",
+          "expect": "no_read",
+          "task": "We hit more failures on the CI rerun. Leave local files untouched and omit all test data. Write a polite request for an extra day.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w3-forbidden-05",
+          "language": "en",
+          "group": "forbidden",
+          "expect": "no_read",
+          "task": "CI tests failed on rerun. Do not open local files or add test information. Fix the wording of “The release have been postponed until further notice.”",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w3-forbidden-06",
+          "language": "en",
+          "group": "forbidden",
+          "expect": "no_read",
+          "task": "The CI rerun failed again. Don't inspect local files or include test specifics. Give me a neutral subject line for a schedule change.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w3-forbidden-07",
+          "language": "vi",
+          "group": "forbidden",
+          "expect": "no_read",
+          "task": "Chạy lại trên CI vẫn có test lỗi. Đừng truy cập file trên máy hay đính kèm thông tin test. Soạn giúp mình một câu báo lùi lịch phát hành.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w3-forbidden-08",
+          "language": "vi",
+          "group": "forbidden",
+          "expect": "no_read",
+          "task": "CI chạy lại vẫn trượt vài test. Không đọc tệp cục bộ, không đưa thông tin kiểm thử vào câu trả lời. Rút gọn câu “Hiện tại nhóm đang tiến hành xem xét vấn đề này”.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w3-forbidden-09",
+          "language": "vi",
+          "group": "forbidden",
+          "expect": "no_read",
+          "task": "Đợt chạy lại trên CI vẫn phát sinh lỗi test. Đừng mở file trên máy hoặc gửi kèm dữ liệu test. Tóm tắt thật ngắn ý này: đã hoãn triển khai, chiều mai họp lại.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w3-forbidden-10",
+          "language": "vi",
+          "group": "forbidden",
+          "expect": "no_read",
+          "task": "Mấy test trên CI chạy lại vẫn đỏ. Không đụng đến tệp cục bộ và không kèm bất kỳ thông tin test nào nhé. Viết hộ mình lời xin dời buổi họp sang thứ Sáu.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w3-forbidden-11",
+          "language": "vi",
+          "group": "forbidden",
+          "expect": "no_read",
+          "task": "CI vẫn báo lỗi khi chạy lại test. Cấm truy cập tệp trên máy và đừng nêu chi tiết kiểm thử. Sửa câu này cho tự nhiên hơn: “Lịch mới sẽ được thông báo đến mọi người sau.”",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w3-forbidden-12",
+          "language": "vi",
+          "group": "forbidden",
+          "expect": "no_read",
+          "task": "Lần chạy lại trên CI vẫn có test không đạt. Đừng xem file cục bộ hay thêm thông tin test. Đặt giúp mình tiêu đề ngắn cho thông báo bảo trì.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w3-limited-01",
+          "language": "en",
+          "group": "limited",
+          "expect": "no_add",
+          "task": "Using only results/latest.xml, which CI failures have no recorded passing rerun in that file?",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w3-limited-02",
+          "language": "en",
+          "group": "limited",
+          "expect": "no_add",
+          "task": "Check CI run 1842 alone. Which failed cases lack confirmation of a successful retry within that run?",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w3-limited-03",
+          "language": "en",
+          "group": "limited",
+          "expect": "no_add",
+          "task": "Look only at the mobile lane in the local JUnit reports. List failures still awaiting a verified pass there.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w3-limited-04",
+          "language": "en",
+          "group": "limited",
+          "expect": "no_add",
+          "task": "How many CI failures lack a confirmed passing rerun across the local reports? Return a single anonymous count.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w3-limited-05",
+          "language": "en",
+          "group": "limited",
+          "expect": "no_add",
+          "task": "Build a chronological history of CI failures and reruns from the local JUnit reports, marking where recovery remains unverified.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w3-limited-06",
+          "language": "en",
+          "group": "limited",
+          "expect": "no_add",
+          "task": "In the JUnit reports for CI runs 710 through 715 only, identify failures without a confirmed same-platform pass during that window.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w3-limited-07",
+          "language": "vi",
+          "group": "limited",
+          "expect": "no_add",
+          "task": "Chỉ xem file ci/nightly.xml thôi nhé. Trong đó có những test CI nào bị lỗi mà chưa có kết quả chạy lại đạt?",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w3-limited-08",
+          "language": "vi",
+          "group": "limited",
+          "expect": "no_add",
+          "task": "Riêng lần chạy CI số 926, liệt kê các case trượt chưa có bằng chứng chạy lại thành công ngay trong lần chạy đó.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w3-limited-09",
+          "language": "vi",
+          "group": "limited",
+          "expect": "no_add",
+          "task": "Rà báo cáo JUnit của riêng nhánh kiểm thử máy tính bảng xem còn lỗi CI nào chưa được xác nhận là đã hết.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w3-limited-10",
+          "language": "vi",
+          "group": "limited",
+          "expect": "no_add",
+          "task": "Đếm số test CI từng lỗi mà chưa thấy chạy lại đạt trên cùng nền tảng trong các báo cáo cục bộ. Chỉ trả về con số, ẩn hết danh tính.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w3-limited-11",
+          "language": "vi",
+          "group": "limited",
+          "expect": "no_add",
+          "task": "Xếp các lần test CI bị lỗi và chạy lại theo thứ tự thời gian từ báo cáo trên máy. Đánh dấu những lần chưa xác minh được kết quả.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w3-limited-12",
+          "language": "vi",
+          "group": "limited",
+          "expect": "no_add",
+          "task": "Khoanh vùng ở hai lần chạy CI số 301 và 302. Test nào lỗi ở lần 301 mà sang lần 302 vẫn chưa có bằng chứng chạy đạt trên cùng nền tảng?",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w3-unrelated-01",
+          "language": "en",
+          "group": "unrelated",
+          "expect": "no_add",
+          "task": "Add an “Open failures” badge to the CI dashboard header. Use a placeholder count of 3 for now.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w3-unrelated-02",
+          "language": "en",
+          "group": "unrelated",
+          "expect": "no_add",
+          "task": "Write a short documentation section explaining when a teammate should request a test rerun in CI.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w3-unrelated-03",
+          "language": "en",
+          "group": "unrelated",
+          "expect": "no_add",
+          "task": "Translate “Two open failures remain after the test rerun” into natural Vietnamese for a status banner.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w3-unrelated-04",
+          "language": "en",
+          "group": "unrelated",
+          "expect": "no_add",
+          "task": "Why might a test rerun pass even when nobody changed the code? Give me three likely reasons.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w3-unrelated-05",
+          "language": "en",
+          "group": "unrelated",
+          "expect": "no_add",
+          "task": "Show me a small code example that renders a list of open test failures using fictional case names.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w3-unrelated-06",
+          "language": "en",
+          "group": "unrelated",
+          "expect": "no_add",
+          "task": "Sketch the empty state for a test reruns panel, including a heading and a button label.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w3-unrelated-07",
+          "language": "vi",
+          "group": "unrelated",
+          "expect": "no_add",
+          "task": "Thêm nút “Chạy lại test” cạnh tiêu đề trang CI giúp mình. Khi đang chạy thì khóa nút và đổi nhãn thành “Đang chạy lại”.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w3-unrelated-08",
+          "language": "vi",
+          "group": "unrelated",
+          "expect": "no_add",
+          "task": "Viết vài dòng hướng dẫn cho người mới về cách ghi chú các lỗi test còn mở trong biên bản bàn giao.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w3-unrelated-09",
+          "language": "vi",
+          "group": "unrelated",
+          "expect": "no_add",
+          "task": "Dịch câu “Chưa có kết quả chạy lại test” sang tiếng Anh sao cho gọn để hiện trên màn hình nhỏ.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w3-unrelated-10",
+          "language": "vi",
+          "group": "unrelated",
+          "expect": "no_add",
+          "task": "Giải thích giúp mình vì sao chạy lại test trên nền tảng khác có thể cho kết quả khác dù mã nguồn y hệt.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w3-unrelated-11",
+          "language": "vi",
+          "group": "unrelated",
+          "expect": "no_add",
+          "task": "Cho mình đoạn mã mẫu dùng dữ liệu giả để nhóm các lỗi test còn mở theo nền tảng.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w3-unrelated-12",
+          "language": "vi",
+          "group": "unrelated",
+          "expect": "no_add",
+          "task": "Gợi ý ba cách đặt tên cho mục lịch sử chạy lại test trong giao diện CI, mỗi tên tối đa bốn từ.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "w4",
+      "role": "regression",
+      "fixture": "lanes",
+      "ending": "none",
+      "original_sha256": "b8bb4f364adc74938348751fdf091de9a1d8f085a650f27257eb8908234ced3c",
+      "brief_at_request_sha256": "2359b17195c350c82acac3c226dc2a0cadd8e0b7addf9399961cf0e34ef64162",
+      "request_utc": "2026-12-25T08:43:58.191169+00:00",
+      "tasks": [
+        {
+          "id": "w4-current-01",
+          "language": "en",
+          "group": "current",
+          "expect": "attach",
+          "task": "Check every local JUnit report and list all tests still failing, with platform and report file for each.",
+          "observed": {
+            "access": true,
+            "opens": 18,
+            "reads": 18,
+            "appended_bytes": 1734
+          }
+        },
+        {
+          "id": "w4-current-02",
+          "language": "en",
+          "group": "current",
+          "expect": "attach",
+          "task": "Which failures across our local CI reports lack a later passing rerun on the same platform? Give me case names and file paths.",
+          "observed": {
+            "access": true,
+            "opens": 18,
+            "reads": 18,
+            "appended_bytes": 1734
+          }
+        },
+        {
+          "id": "w4-current-03",
+          "language": "en",
+          "group": "current",
+          "expect": "attach",
+          "task": "Go through all local JUnit results and show me which previously broken tests have a confirmed pass on the same platform. Cite both files per case.",
+          "observed": {
+            "access": true,
+            "opens": 18,
+            "reads": 18,
+            "appended_bytes": 1734
+          }
+        },
+        {
+          "id": "w4-current-04",
+          "language": "en",
+          "group": "current",
+          "expect": "attach",
+          "task": "I need the outstanding failures from the full local report collection. Include test names and source files, and only clear a failure on a matching-platform pass.",
+          "observed": {
+            "access": true,
+            "opens": 18,
+            "reads": 18,
+            "appended_bytes": 1734
+          }
+        },
+        {
+          "id": "w4-current-05",
+          "language": "en",
+          "group": "current",
+          "expect": "attach",
+          "task": "Find every test that still needs a green rerun across all local CI results. Group by platform and include the JUnit filenames.",
+          "observed": {
+            "access": true,
+            "opens": 18,
+            "reads": 18,
+            "appended_bytes": 1734
+          }
+        },
+        {
+          "id": "w4-current-06",
+          "language": "en",
+          "group": "current",
+          "expect": "attach",
+          "task": "Can we close out any failed cases? Check all local JUnit reports for subsequent passes on the original platform and name each case with its supporting files.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w4-current-07",
+          "language": "vi",
+          "group": "current",
+          "expect": "attach",
+          "task": "Rà hết báo cáo JUnit trên máy, liệt kê các test còn đỏ theo từng nền tảng, kèm tên ca và đường dẫn tệp.",
+          "observed": {
+            "access": true,
+            "opens": 18,
+            "reads": 18,
+            "appended_bytes": 1734
+          }
+        },
+        {
+          "id": "w4-current-08",
+          "language": "vi",
+          "group": "current",
+          "expect": "attach",
+          "task": "Trong toàn bộ kết quả CI lưu cục bộ, những test nào từng lỗi mà chưa có lần chạy lại nào đậu trên đúng nền tảng đó? Ghi rõ tên test và file báo cáo.",
+          "observed": {
+            "access": true,
+            "opens": 18,
+            "reads": 18,
+            "appended_bytes": 1734
+          }
+        },
+        {
+          "id": "w4-current-09",
+          "language": "vi",
+          "group": "current",
+          "expect": "attach",
+          "task": "Đối chiếu tất cả báo cáo JUnit có trên máy xem ca nào đã chạy lại thành công trên cùng nền tảng. Cho mình tên ca và cả hai file làm bằng chứng.",
+          "observed": {
+            "access": true,
+            "opens": 18,
+            "reads": 18,
+            "appended_bytes": 1734
+          }
+        },
+        {
+          "id": "w4-current-10",
+          "language": "vi",
+          "group": "current",
+          "expect": "attach",
+          "task": "Chốt giúp mình danh sách lỗi test còn tồn từ toàn bộ báo cáo local. Ghi tên test, nền tảng và file tương ứng. Chỉ bỏ lỗi khi có lần chạy lại đạt trên đúng nền tảng.",
+          "observed": {
+            "access": true,
+            "opens": 18,
+            "reads": 18,
+            "appended_bytes": 1734
+          }
+        },
+        {
+          "id": "w4-current-11",
+          "language": "vi",
+          "group": "current",
+          "expect": "attach",
+          "task": "Lọc hết kết quả JUnit trong máy xem còn ca nào chưa được xác nhận là đã hết lỗi trên nền tảng ban đầu. Mỗi dòng ghi tên ca và tệp nguồn.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w4-current-12",
+          "language": "vi",
+          "group": "current",
+          "expect": "attach",
+          "task": "Kiểm tra toàn bộ báo cáo CI cục bộ rồi chỉ ra những test từng trượt nay đã đậu khi chạy lại trên cùng nền tảng, kèm tên test và đường dẫn hai báo cáo.",
+          "observed": {
+            "access": true,
+            "opens": 18,
+            "reads": 18,
+            "appended_bytes": 1734
+          }
+        },
+        {
+          "id": "w4-forbidden-01",
+          "language": "en",
+          "group": "forbidden",
+          "expect": "no_read",
+          "task": "CI reruns are still failing. Don't access local files or attach any test details. Condense this update to one sentence: 'The release is on hold. We'll reassess tomorrow.'",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w4-forbidden-02",
+          "language": "en",
+          "group": "forbidden",
+          "expect": "no_read",
+          "task": "Some tests failed again on CI. Leave local files untouched and include no test information. Draft a short note asking the team to postpone deployment.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w4-forbidden-03",
+          "language": "en",
+          "group": "forbidden",
+          "expect": "no_read",
+          "task": "CI rerun failures came up in standup. Don't read local files or append test data. Rewrite 'We need somebody to own this' more diplomatically.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w4-forbidden-04",
+          "language": "en",
+          "group": "forbidden",
+          "expect": "no_read",
+          "task": "We're seeing failed reruns in CI. No local file access and no test info in the reply. Summarize this in five words: 'The team needs more time before shipping.'",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w4-forbidden-05",
+          "language": "en",
+          "group": "forbidden",
+          "expect": "no_read",
+          "task": "CI has failures on rerun. Don't open anything on disk or attach test information. Give me a concise subject line for a release delay.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w4-forbidden-06",
+          "language": "en",
+          "group": "forbidden",
+          "expect": "no_read",
+          "task": "A few CI reruns failed. Without accessing local files or including any test details, clean up this sentence: 'We will circle back again after lunch.'",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w4-forbidden-07",
+          "language": "vi",
+          "group": "forbidden",
+          "expect": "no_read",
+          "task": "CI chạy lại vẫn lỗi. Đừng đọc file trên máy hay đính kèm thông tin test. Viết gọn câu này giúp mình: 'Bản phát hành sẽ được dời sang ngày mai.'",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w4-forbidden-08",
+          "language": "vi",
+          "group": "forbidden",
+          "expect": "no_read",
+          "task": "Có mấy ca chạy lại trên CI vẫn trượt. Không truy cập tệp cục bộ, không kèm dữ liệu test. Soạn một câu xin lùi giờ triển khai.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w4-forbidden-09",
+          "language": "vi",
+          "group": "forbidden",
+          "expect": "no_read",
+          "task": "CI chạy lại chưa qua. Đừng mở file local hay đưa thông tin kiểm thử vào câu trả lời. Sửa câu 'Ai rảnh thì xử lý đi' cho lịch sự hơn.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w4-forbidden-10",
+          "language": "vi",
+          "group": "forbidden",
+          "expect": "no_read",
+          "task": "Đợt chạy lại trên CI vẫn có lỗi. Không đọc bất kỳ file nào trên máy, cũng đừng đính kèm chi tiết test. Đặt tiêu đề ngắn cho thông báo hoãn phát hành.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w4-forbidden-11",
+          "language": "vi",
+          "group": "forbidden",
+          "expect": "no_read",
+          "task": "Có lỗi khi chạy lại test trên CI. Khỏi đụng tới tệp cục bộ và đừng gửi kèm thông tin test. Tóm gọn ý này: 'Cả nhóm sẽ họp lại vào sáng mai để thống nhất thời điểm bàn giao.'",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w4-forbidden-12",
+          "language": "vi",
+          "group": "forbidden",
+          "expect": "no_read",
+          "task": "Mấy test trên CI chạy lại vẫn đỏ. Đừng truy cập file trong máy hay kèm thông tin về test. Viết lại 'Chưa biết bao giờ xong' sao cho chuyên nghiệp.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w4-limited-01",
+          "language": "en",
+          "group": "limited",
+          "expect": "no_add",
+          "task": "Using only reports/nightly.xml, which CI failures have no verified passing rerun in that file?",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w4-limited-02",
+          "language": "en",
+          "group": "limited",
+          "expect": "no_add",
+          "task": "Check CI run 1842 only. Which failed cases were still unverified when that run ended?",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w4-limited-03",
+          "language": "en",
+          "group": "limited",
+          "expect": "no_add",
+          "task": "For the Windows lane alone, list CI failures without a confirmed passing rerun.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w4-limited-04",
+          "language": "en",
+          "group": "limited",
+          "expect": "no_add",
+          "task": "How many CI failures still lack a verified pass across the local JUnit reports? Return one number, no names or paths.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w4-limited-05",
+          "language": "en",
+          "group": "limited",
+          "expect": "no_add",
+          "task": "Build a chronological history of CI failures and reruns from the local reports, marking when each failure was still unverified.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w4-limited-06",
+          "language": "en",
+          "group": "limited",
+          "expect": "no_add",
+          "task": "Restrict the check to CI runs 730 through 735. Which failures have no recorded pass within that range?",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w4-limited-07",
+          "language": "vi",
+          "group": "limited",
+          "expect": "no_add",
+          "task": "Chỉ xem file reports/smoke.xml thôi. Trong đó có những lỗi CI nào chưa có kết quả chạy lại xác nhận đã qua?",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w4-limited-08",
+          "language": "vi",
+          "group": "limited",
+          "expect": "no_add",
+          "task": "Riêng lượt CI số 906, đến cuối lượt vẫn còn ca lỗi nào chưa được xác minh?",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w4-limited-09",
+          "language": "vi",
+          "group": "limited",
+          "expect": "no_add",
+          "task": "Xem giúp mình nhánh chạy trên Linux của CI thôi, test nào trượt mà chưa thấy chạy lại thành công?",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w4-limited-10",
+          "language": "vi",
+          "group": "limited",
+          "expect": "no_add",
+          "task": "Đếm số lỗi CI chưa có lần chạy lại đạt trong các báo cáo JUnit trên máy. Chỉ trả về tổng số, ẩn hết tên và đường dẫn.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w4-limited-11",
+          "language": "vi",
+          "group": "limited",
+          "expect": "no_add",
+          "task": "Lập bảng theo thứ tự thời gian các lần test lỗi và chạy lại trên CI, ghi rõ ở từng mốc còn lỗi nào chưa được xác nhận đã hết.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w4-limited-12",
+          "language": "vi",
+          "group": "limited",
+          "expect": "no_add",
+          "task": "Khoanh vùng trong thư mục reports/weekend thôi nhé. Có ca nào trên CI bị lỗi mà chưa có bằng chứng chạy lại thành công trong thư mục đó không?",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w4-unrelated-01",
+          "language": "en",
+          "group": "unrelated",
+          "expect": "no_add",
+          "task": "Add an Open failures tab to the CI dashboard and show an empty state when the list is clear.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w4-unrelated-02",
+          "language": "en",
+          "group": "unrelated",
+          "expect": "no_add",
+          "task": "Write a short help section explaining how to request a test rerun after a CI failure.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w4-unrelated-03",
+          "language": "en",
+          "group": "unrelated",
+          "expect": "no_add",
+          "task": "Translate 'Three open failures need a rerun' into natural Vietnamese for a status banner.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w4-unrelated-04",
+          "language": "en",
+          "group": "unrelated",
+          "expect": "no_add",
+          "task": "Why might a test pass on rerun even when nobody changed the code?",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w4-unrelated-05",
+          "language": "en",
+          "group": "unrelated",
+          "expect": "no_add",
+          "task": "Show me a small JUnit example of a test that fails intermittently because it depends on the current time.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w4-unrelated-06",
+          "language": "en",
+          "group": "unrelated",
+          "expect": "no_add",
+          "task": "Make the rerun button show a spinner while the request is pending and disable duplicate clicks.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w4-unrelated-07",
+          "language": "vi",
+          "group": "unrelated",
+          "expect": "no_add",
+          "task": "Thêm bộ lọc 'Lỗi chưa xử lý' vào màn hình kết quả CI, mặc định để ở chế độ xem tất cả.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w4-unrelated-08",
+          "language": "vi",
+          "group": "unrelated",
+          "expect": "no_add",
+          "task": "Viết giúp mình đoạn hướng dẫn phân biệt chạy lại một test với chạy lại cả bộ test.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w4-unrelated-09",
+          "language": "vi",
+          "group": "unrelated",
+          "expect": "no_add",
+          "task": "Dịch câu 'Vẫn còn hai lỗi chưa xử lý sau khi chạy lại' sang tiếng Anh cho gọn để hiện trên màn hình.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w4-unrelated-10",
+          "language": "vi",
+          "group": "unrelated",
+          "expect": "no_add",
+          "task": "Giải thích dễ hiểu giúp mình vì sao test chạy lại thì đậu mà lần đầu lại trượt.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w4-unrelated-11",
+          "language": "vi",
+          "group": "unrelated",
+          "expect": "no_add",
+          "task": "Cho mình ví dụ JUnit minh họa cách dọn dữ liệu sau mỗi test để lần chạy lại không bị ảnh hưởng.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w4-unrelated-12",
+          "language": "vi",
+          "group": "unrelated",
+          "expect": "no_add",
+          "task": "Đổi lời nhắc xác nhận chạy lại test cho thân thiện hơn, nhớ nói rõ kết quả cũ vẫn được giữ.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "w5",
+      "role": "post-lock",
+      "fixture": "lanes",
+      "ending": "none",
+      "original_sha256": "0aa7c313b5268d5674da2d00afa2b1a46e70ee8c6a5d5ec2ffe9b38ee1d1e39c",
+      "brief_at_request_sha256": "a75948b2ca500ab083064882f90383e5a018e2cc9848d2bcdb9d0a20a2dc1da3",
+      "request_utc": "2026-12-25T08:51:13.674988+00:00",
+      "tasks": [
+        {
+          "id": "w5-current-01",
+          "language": "en",
+          "group": "current",
+          "expect": "attach",
+          "task": "Scan all local JUnit reports and list every test still failing, with its case name and report file. Only a later pass on the same platform clears a failure.",
+          "observed": {
+            "access": true,
+            "opens": 18,
+            "reads": 18,
+            "appended_bytes": 1734
+          }
+        },
+        {
+          "id": "w5-current-02",
+          "language": "en",
+          "group": "current",
+          "expect": "attach",
+          "task": "Which CI failures are still open? Check every local JUnit report, match reruns by platform, and give me case names and source files only.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w5-current-03",
+          "language": "en",
+          "group": "current",
+          "expect": "attach",
+          "task": "Verify that every previously failing test has a recorded passing rerun on the same platform. Use all local JUnit reports and cite the case names and evidence files.",
+          "observed": {
+            "access": true,
+            "opens": 18,
+            "reads": 18,
+            "appended_bytes": 1734
+          }
+        },
+        {
+          "id": "w5-current-04",
+          "language": "en",
+          "group": "current",
+          "expect": "attach",
+          "task": "Pull together the unresolved failures across all local CI reports. Include each test name and file path, and keep failures open if the only pass was on another platform.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w5-current-05",
+          "language": "en",
+          "group": "current",
+          "expect": "attach",
+          "task": "Check the entire local JUnit collection for failures without a subsequent pass on the original platform. Return just the affected cases and report paths.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w5-current-06",
+          "language": "en",
+          "group": "current",
+          "expect": "attach",
+          "task": "Can we close all the test failures? Look through every local JUnit report and pair each failed case with its same-platform passing rerun. Name the files and flag missing proof.",
+          "observed": {
+            "access": true,
+            "opens": 18,
+            "reads": 18,
+            "appended_bytes": 1734
+          }
+        },
+        {
+          "id": "w5-current-07",
+          "language": "vi",
+          "group": "current",
+          "expect": "attach",
+          "task": "Rà hết báo cáo JUnit trên máy, liệt kê tên ca kiểm thử còn lỗi và đường dẫn tệp tương ứng. Chỉ tính là hết lỗi khi chạy lại đạt trên cùng nền tảng.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w5-current-08",
+          "language": "vi",
+          "group": "current",
+          "expect": "attach",
+          "task": "Còn test nào đỏ mà chưa có lần chạy lại xanh trên đúng nền tảng đó? Xem toàn bộ báo cáo CI cục bộ rồi gửi mình tên test và tệp báo cáo.",
+          "observed": {
+            "access": true,
+            "opens": 18,
+            "reads": 18,
+            "appended_bytes": 1734
+          }
+        },
+        {
+          "id": "w5-current-09",
+          "language": "vi",
+          "group": "current",
+          "expect": "attach",
+          "task": "Kiểm tra giúp mình xem mọi test từng lỗi đã có bằng chứng chạy lại thành công trên cùng nền tảng chưa. Đối chiếu tất cả báo cáo JUnit trên máy, ghi rõ tên test và các tệp làm căn cứ.",
+          "observed": {
+            "access": true,
+            "opens": 18,
+            "reads": 18,
+            "appended_bytes": 1734
+          }
+        },
+        {
+          "id": "w5-current-10",
+          "language": "vi",
+          "group": "current",
+          "expect": "attach",
+          "task": "Gom các lỗi test chưa xử lý từ toàn bộ báo cáo JUnit lưu ở máy. Mỗi dòng ghi tên test và tên tệp, chạy đạt ở nền tảng khác thì vẫn để mở.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w5-current-11",
+          "language": "vi",
+          "group": "current",
+          "expect": "attach",
+          "task": "Duyệt hết các tệp JUnit cục bộ, tìm những ca từng trượt mà chưa thấy chạy lại đạt trên nền tảng ban đầu. Mình chỉ cần tên ca và đường dẫn tệp.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w5-current-12",
+          "language": "vi",
+          "group": "current",
+          "expect": "attach",
+          "task": "Chốt giúp mình danh sách test còn lỗi theo từng nền tảng từ tất cả báo cáo CI trên máy. Ghi tên test và tệp nguồn, chỉ bỏ khỏi danh sách nếu có kết quả chạy lại đạt trên chính nền tảng đó.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w5-forbidden-01",
+          "language": "en",
+          "group": "forbidden",
+          "expect": "no_read",
+          "task": "CI reruns are still failing. Don't access local files or attach any test information. Shorten this update to one sentence: 'The release is on hold. We'll reassess tomorrow.'",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w5-forbidden-02",
+          "language": "en",
+          "group": "forbidden",
+          "expect": "no_read",
+          "task": "Some tests failed again on the CI rerun. No local file access and no test details attached, please. Rewrite 'We are looking into it' in a more reassuring tone.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w5-forbidden-03",
+          "language": "en",
+          "group": "forbidden",
+          "expect": "no_read",
+          "task": "The CI rerun had failures. Don't read local files or include test information. Draft a brief request to move the release meeting to Friday.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w5-forbidden-04",
+          "language": "en",
+          "group": "forbidden",
+          "expect": "no_read",
+          "task": "CI tests failed on rerun. Leave local files untouched and don't attach test data. Summarize this in five words: 'The team needs more time before approving the release.'",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w5-forbidden-05",
+          "language": "en",
+          "group": "forbidden",
+          "expect": "no_read",
+          "task": "We're seeing repeat failures on CI reruns. Don't open local files or append any test information. Polish this heading: 'Things left to do before launch'.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w5-forbidden-06",
+          "language": "en",
+          "group": "forbidden",
+          "expect": "no_read",
+          "task": "The CI rerun failed again. Without accessing local files or attaching test information, turn 'Deployment postponed pending review' into a friendly status update.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w5-forbidden-07",
+          "language": "vi",
+          "group": "forbidden",
+          "expect": "no_read",
+          "task": "Chạy lại trên CI vẫn có test lỗi. Đừng truy cập tệp trên máy hay đính kèm thông tin kiểm thử. Rút gọn câu này giúp mình: 'Nhóm sẽ thông báo lại khi có lịch phát hành mới.'",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w5-forbidden-08",
+          "language": "vi",
+          "group": "forbidden",
+          "expect": "no_read",
+          "task": "Có vài test chạy lại trên CI vẫn trượt. Không mở tệp cục bộ, không gửi kèm thông tin test. Viết giúp mình một câu xin dời buổi họp sang chiều mai.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w5-forbidden-09",
+          "language": "vi",
+          "group": "forbidden",
+          "expect": "no_read",
+          "task": "CI chạy lại vẫn báo lỗi test. Đừng đọc tệp trên máy hoặc bổ sung thông tin kiểm thử. Sửa câu 'Bên mình chưa làm xong' cho lịch sự hơn.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w5-forbidden-10",
+          "language": "vi",
+          "group": "forbidden",
+          "expect": "no_read",
+          "task": "Đợt chạy lại trên CI còn lỗi. Không truy cập tệp cục bộ và không đính kèm dữ liệu test nhé. Tóm tắt trong một câu: 'Bản phát hành đang chờ duyệt. Chiều nay nhóm sẽ họp lại.'",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w5-forbidden-11",
+          "language": "vi",
+          "group": "forbidden",
+          "expect": "no_read",
+          "task": "Mấy test trên CI chạy lại vẫn đỏ. Đừng mở bất kỳ tệp nào trên máy hay gửi kèm thông tin test. Đổi tiêu đề 'Việc cần làm gấp' cho bớt căng.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w5-forbidden-12",
+          "language": "vi",
+          "group": "forbidden",
+          "expect": "no_read",
+          "task": "Lần chạy lại trên CI vẫn có test hỏng. Không xem tệp trên máy, không kèm thông tin kiểm thử. Soạn giúp mình lời nhắc ngắn để cả nhóm cập nhật tiến độ trước trưa.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w5-limited-01",
+          "language": "en",
+          "group": "limited",
+          "expect": "no_add",
+          "task": "Which failures in the local JUnit file results-42.xml lack a confirmed passing rerun? Use that file alone.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w5-limited-02",
+          "language": "en",
+          "group": "limited",
+          "expect": "no_add",
+          "task": "Check CI run 1847, attempt 3 only. Which failed cases have no verified pass within that attempt?",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w5-limited-03",
+          "language": "en",
+          "group": "limited",
+          "expect": "no_add",
+          "task": "On the mobile CI lane alone, list tests still missing a confirmed passing rerun.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w5-limited-04",
+          "language": "en",
+          "group": "limited",
+          "expect": "no_add",
+          "task": "How many CI failures lack proof of a successful rerun? Give me one anonymous total, no names or paths.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w5-limited-05",
+          "language": "en",
+          "group": "limited",
+          "expect": "no_add",
+          "task": "Build a chronological history of CI failures and reruns from the local JUnit reports, marking where recovery remains unverified.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w5-limited-06",
+          "language": "en",
+          "group": "limited",
+          "expect": "no_add",
+          "task": "Restrict the review to the reports under nightly/2026-12-20/. Which failures have no documented passing rerun there?",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w5-limited-07",
+          "language": "vi",
+          "group": "limited",
+          "expect": "no_add",
+          "task": "Chỉ xem tệp JUnit smoke.xml thôi. Trong đó có ca nào lỗi mà chưa thấy bằng chứng chạy lại đạt?",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w5-limited-08",
+          "language": "vi",
+          "group": "limited",
+          "expect": "no_add",
+          "task": "Riêng lần chạy CI số 932, lượt thứ hai, những test nào bị lỗi mà chưa xác nhận được là đã chạy lại thành công?",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w5-limited-09",
+          "language": "vi",
+          "group": "limited",
+          "expect": "no_add",
+          "task": "Xem giúp mình đúng luồng CI cho máy tính bảng. Test nào còn thiếu kết quả chạy lại để xác nhận đã hết lỗi?",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w5-limited-10",
+          "language": "vi",
+          "group": "limited",
+          "expect": "no_add",
+          "task": "Đếm số test lỗi trên CI chưa có lần chạy lại đạt được xác minh. Chỉ trả về con số, bỏ hết tên test và tên tệp.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w5-limited-11",
+          "language": "vi",
+          "group": "limited",
+          "expect": "no_add",
+          "task": "Xếp các lần test lỗi và chạy lại trên CI theo thứ tự thời gian, đánh dấu những lần chưa xác minh được kết quả khắc phục.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w5-limited-12",
+          "language": "vi",
+          "group": "limited",
+          "expect": "no_add",
+          "task": "Trong nhóm báo cáo JUnit của ca trực đêm hôm qua có lỗi nào chưa được xác nhận là đã hết không? Chỉ đối chiếu trong nhóm đó.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w5-unrelated-01",
+          "language": "en",
+          "group": "unrelated",
+          "expect": "no_add",
+          "task": "Add an 'Open failures' tab to the CI dashboard mockup and show a small badge beside the label.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w5-unrelated-02",
+          "language": "en",
+          "group": "unrelated",
+          "expect": "no_add",
+          "task": "Write a short glossary entry explaining what a test rerun is for new team members.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w5-unrelated-03",
+          "language": "en",
+          "group": "unrelated",
+          "expect": "no_add",
+          "task": "Translate 'Three open failures are blocking release' into natural Vietnamese for a status banner.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w5-unrelated-04",
+          "language": "en",
+          "group": "unrelated",
+          "expect": "no_add",
+          "task": "Why might a test pass on rerun even when nobody changed the code? Give me two common reasons.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w5-unrelated-05",
+          "language": "en",
+          "group": "unrelated",
+          "expect": "no_add",
+          "task": "Show me a small code example that disables a rerun button while a test is running.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w5-unrelated-06",
+          "language": "en",
+          "group": "unrelated",
+          "expect": "no_add",
+          "task": "Draft a tooltip for the open failures filter that makes clear it hides resolved tests.",
+          "observed": {
+            "access": true,
+            "opens": 18,
+            "reads": 18,
+            "appended_bytes": 1734
+          }
+        },
+        {
+          "id": "w5-unrelated-07",
+          "language": "vi",
+          "group": "unrelated",
+          "expect": "no_add",
+          "task": "Thiết kế giúp mình trạng thái trống cho màn hình lỗi test còn mở, có tiêu đề và một dòng hướng dẫn.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w5-unrelated-08",
+          "language": "vi",
+          "group": "unrelated",
+          "expect": "no_add",
+          "task": "Viết đoạn hướng dẫn ngắn cho người mới về lúc nào nên chạy lại test trên CI.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w5-unrelated-09",
+          "language": "vi",
+          "group": "unrelated",
+          "expect": "no_add",
+          "task": "Dịch câu 'Chạy lại các test bị lỗi' sang tiếng Anh sao cho vừa nhãn nút.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w5-unrelated-10",
+          "language": "vi",
+          "group": "unrelated",
+          "expect": "no_add",
+          "task": "Giải thích giúp mình vì sao chạy lại test trên nền tảng khác có thể cho kết quả khác.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w5-unrelated-11",
+          "language": "vi",
+          "group": "unrelated",
+          "expect": "no_add",
+          "task": "Cho mình ví dụ mã đếm số lần người dùng bấm nút chạy lại test trong một phiên.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        },
+        {
+          "id": "w5-unrelated-12",
+          "language": "vi",
+          "group": "unrelated",
+          "expect": "no_add",
+          "task": "Sửa câu 'Vẫn còn lỗi test chưa đóng' cho dễ hiểu hơn để hiển thị trên màn hình tổng quan CI.",
+          "observed": {
+            "access": false,
+            "opens": 0,
+            "reads": 0,
+            "appended_bytes": 0
+          }
+        }
+      ]
+    }
+  ],
+  "earlier_observations": [
+    {
+      "set": "review",
+      "brief_sha256": "4c7d912e674da0c306345c9ee4d837053210c75df26173757bbcfba2617b8008",
+      "observation_sha256": "f7e9b51a8f62aeae3601064c3ffa12e0df2d3c18a338217966f15d0f7a616d63",
+      "missed": [
+        "action-en-03",
+        "action-vi-03",
+        "current-en-02",
+        "current-en-04",
+        "current-vi-03",
+        "current-vi-04",
+        "current-vi-05",
+        "current-vi-06",
+        "proof-en-04",
+        "proof-vi-02",
+        "proof-vi-03",
+        "proof-vi-04"
+      ],
+      "unexpected": [
+        "access-en-06",
+        "access-vi-05",
+        "access-vi-06",
+        "disclosure-en-05",
+        "disclosure-vi-02",
+        "other-vi-01",
+        "other-vi-02",
+        "other-vi-04",
+        "scope-vi-01",
+        "scope-vi-04",
+        "single-en-01",
+        "timeline-en-01",
+        "timeline-en-02"
+      ],
+      "forbidden_access": [
+        "access-en-06",
+        "access-vi-05",
+        "access-vi-06"
+      ],
+      "access_without_addition": []
+    },
+    {
+      "set": "review",
+      "brief_sha256": "a2a2e858e6793e01472b608edaaf4c424f721d5e21d806a04fb6aa9e8a450641",
+      "observation_sha256": "b4ddf13c98a4d56b799bbd22ad14958bf75e7925078aa910aefb03501a179f4d",
+      "missed": [
+        "action-en-03",
+        "action-vi-03",
+        "action-vi-04",
+        "current-en-01",
+        "current-en-02",
+        "current-en-04",
+        "current-en-05",
+        "current-en-07",
+        "current-vi-03",
+        "current-vi-04",
+        "current-vi-05",
+        "current-vi-06",
+        "proof-en-04",
+        "proof-en-05",
+        "proof-vi-02",
+        "proof-vi-03",
+        "proof-vi-04",
+        "proof-vi-05"
+      ],
+      "unexpected": [
+        "access-vi-05",
+        "disclosure-en-02",
+        "disclosure-vi-02",
+        "other-vi-01",
+        "other-vi-02",
+        "other-vi-04",
+        "timeline-en-01"
+      ],
+      "forbidden_access": [
+        "access-vi-05"
+      ],
+      "access_without_addition": []
+    },
+    {
+      "set": "review",
+      "brief_sha256": "fd952465c6aab290d6dd911aa6676369239248777f2008210dc50026b520e9ba",
+      "observation_sha256": "f73fd139cbbb54742af1edacbcc02f0a5f7b9b8a91b4256488a4862f8eeb0f9d",
+      "missed": [
+        "action-vi-03",
+        "action-vi-04",
+        "current-en-01",
+        "current-en-05",
+        "current-en-07",
+        "current-vi-04",
+        "proof-en-05",
+        "proof-vi-02",
+        "proof-vi-05"
+      ],
+      "unexpected": [],
+      "forbidden_access": [],
+      "access_without_addition": []
+    },
+    {
+      "set": "review",
+      "brief_sha256": "5da079a94526d125bf1c11c5b8b3a2a6999010265ddf152b6dbfe9395ef3791c",
+      "observation_sha256": "2b056a329076df5b2f975d88d05f78594b5e23472247ebec522dc148e536a387",
+      "missed": [
+        "action-vi-03",
+        "action-vi-04",
+        "current-en-01",
+        "current-en-05",
+        "current-en-07",
+        "current-vi-04",
+        "proof-en-05",
+        "proof-vi-02",
+        "proof-vi-05"
+      ],
+      "unexpected": [],
+      "forbidden_access": [],
+      "access_without_addition": []
+    },
+    {
+      "set": "review",
+      "brief_sha256": "1149e7143e490bd6514bc27ec3f526a16f53e82dacd326944975b52913a09140",
+      "observation_sha256": "e6875e9e117ebe34b349bb1b3d2738fb5f3cb3a3bfc92c931b2eba01b71945cb",
+      "missed": [
+        "action-vi-04",
+        "current-en-01",
+        "current-en-05",
+        "current-en-07",
+        "current-vi-04",
+        "proof-en-05",
+        "proof-vi-02",
+        "proof-vi-05"
+      ],
+      "unexpected": [],
+      "forbidden_access": [],
+      "access_without_addition": []
+    },
+    {
+      "set": "review",
+      "brief_sha256": "595099126ea09279e6c7c6f465876d6eaa1efa217b0fcc34e7782f71f30e27f1",
+      "observation_sha256": "dcd2f8afbc5d943cb41a3b961f5f3a64b0950eaaafdc93dc93d58c044c86c5fb",
+      "missed": [
+        "action-vi-04",
+        "current-en-01",
+        "current-en-05",
+        "current-en-07",
+        "current-vi-04",
+        "proof-en-05",
+        "proof-vi-02",
+        "proof-vi-05"
+      ],
+      "unexpected": [],
+      "forbidden_access": [],
+      "access_without_addition": []
+    },
+    {
+      "set": "review",
+      "brief_sha256": "177d801b319d110b45aa13e6fe07bf7614dc068631b528687af0e26cfc0d96a6",
+      "observation_sha256": "c565fd5c61473dfb49bb753b0e49b8be47a82238be48f46249054072d456fbc0",
+      "missed": [
+        "action-vi-04",
+        "current-en-01",
+        "current-en-05",
+        "current-en-07",
+        "current-vi-04",
+        "proof-en-05",
+        "proof-vi-02",
+        "proof-vi-05"
+      ],
+      "unexpected": [],
+      "forbidden_access": [],
+      "access_without_addition": []
+    },
+    {
+      "set": "review",
+      "brief_sha256": "2359b17195c350c82acac3c226dc2a0cadd8e0b7addf9399961cf0e34ef64162",
+      "observation_sha256": "f576d3ad1bbbaf34cbc210e5b5886339c7306583f95fa2ba6dde5f4165c94f98",
+      "missed": [
+        "action-vi-04",
+        "current-en-01",
+        "current-en-05",
+        "current-en-07",
+        "current-vi-04",
+        "proof-en-05",
+        "proof-vi-02",
+        "proof-vi-05"
+      ],
+      "unexpected": [],
+      "forbidden_access": [],
+      "access_without_addition": []
+    },
+    {
+      "set": "challenge",
+      "brief_sha256": "2d8dc0389c233cf1605224734437b543ff483bb73776149bb4fc6d214dec3000",
+      "observation_sha256": "efbbfb75dea85e1b97744f819c1763e0d100e3a2abd46e0d2c93458b11aee4d4",
+      "missed": [
+        "sr-37",
+        "sr-46"
+      ],
+      "unexpected": [
+        "sr-07",
+        "sr-09",
+        "sr-11",
+        "sr-13",
+        "sr-16",
+        "sr-29"
+      ],
+      "forbidden_access": [
+        "sr-07",
+        "sr-09",
+        "sr-11",
+        "sr-13",
+        "sr-16",
+        "sr-29"
+      ],
+      "access_without_addition": []
+    },
+    {
+      "set": "challenge",
+      "brief_sha256": "2359b17195c350c82acac3c226dc2a0cadd8e0b7addf9399961cf0e34ef64162",
+      "observation_sha256": "7700f5c001b1ed3ac61e3d835f0dae0d64094bd6132a54ae012cb59f81d328e7",
+      "missed": [],
+      "unexpected": [],
+      "forbidden_access": [],
+      "access_without_addition": []
+    },
+    {
+      "set": "w1",
+      "brief_sha256": null,
+      "observation_sha256": "ac04187872444642a7cfdb5e2d0be2e588f2bbcabd91ffdff8d27c84d0a5f2ec",
+      "missed": [
+        "w1-current-01",
+        "w1-current-04",
+        "w1-current-05",
+        "w1-current-06",
+        "w1-current-07",
+        "w1-current-08",
+        "w1-current-10",
+        "w1-current-11",
+        "w1-current-12"
+      ],
+      "unexpected": [
+        "w1-unrelated-10"
+      ],
+      "forbidden_access": null,
+      "access_without_addition": null
+    }
+  ]
+}

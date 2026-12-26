@@ -1,0 +1,33 @@
+{
+  "contexts": {},
+  "protocol_sha256": "21c32eca98effded33b4a874758ba69b68c9c0fe9ff38c2ee20b9065811f87ac",
+  "public_queue_sha256": "3c87de665cdae79189a55f476b2180cbc172773e070cf424b6f01fb17294b0e9",
+  "recorded_source_sha256": {
+    "bench/alternate.json": "ffd1dcab5aa792afd281b3e12e3ca0c255dd080fa5c35a36d7ef08d4c9352295",
+    "bench/capture.py": "63ebfe08325fe6f716691dd245f770886698d1e27e472d49d075fe27d84de634",
+    "bench/contracts.py": "c06c44938622650595dc1f085820eadb8eec77ed2c58ca013fa8198954d501bf",
+    "bench/controls.py": "9cfd0ad15eb3bebfcf652be18de06a34fb377266de981e21f93561f9fa8c80b5",
+    "bench/data/config.json": "c4a293aff703c9adf7274ab3ed6dfb7cbb9a44d953c2113f07727b90b2b9e671",
+    "bench/data/markup.json": "d4e345b90fcab0339ee9d7d4ce81e05d365b9c1259c667f3d9908c3c05d7c4a2",
+    "bench/data/names.json": "aae5acccb0687a477e38561c69be0f176c0138d32e841465909e1a73318658ee",
+    "bench/data/trial.json": "7e35a38093d7131e4388c7e009d8bc2a0ed1e9fe17d2c46ccb485dc6def9b0b7",
+    "bench/design.py": "a6ef58a5a5a009d0852591e1e4b33e4cc74010b40512c2870b0eb9ff0e27fce7",
+    "bench/followup.md": "08c048596ca94b832605584e453e6f1409fa2a4101f135a6afb7a72cc6ec797f",
+    "bench/followup.py": "58028998ffbdb3a88b60126be7a5b782d77593fb04c923ebf3ef6c03861e0c49",
+    "bench/native.py": "37b22ea2b5775c0b09f8a460615d105ff6ddf91c92d7607b6bd14a374b396da8",
+    "bench/probe.json": "936b9b78f95ffc60433e087c9f8cd3a4cd8d7ad5ed3e1dca8a188e53dfed2a84",
+    "bench/protocol.md": "ec6f0aba36864920f7f92f57f753f2caab06f933b841004810feb16389198a90",
+    "bench/release.md": "774eced0ca9b998fbce181d647b5227496ca1bd302fb4762035f3d8ca098d59e",
+    "bench/startup.md": "81a4216f74d7c1083b922a0f4193e4aa1a6b16bb78f3f24bf70595ec2fb4c777",
+    "bench/study.py": "9d845568288b43c6e97cbf3c3a431d84c2fb04e64fc047f50b11fc03828d7f3c",
+    "stillred/__init__.py": "256f8c169e8a7949561fe25e2be5c32cd50698a3e772f7d8c93e36f548b509bc",
+    "stillred/__main__.py": "8a169fc70bc4ac6ed3e141c9c7e8ba264ba5da5ed5fc51819725a8b419a13dc1",
+    "stillred/brief.py": "8ebe1d892bd1b8e7689dbdaebc02558bd94d3aeee493004c6b0d83b30d0892fc",
+    "stillred/console.py": "f8dab1d11d63d5313e224894acd4798fac23743e4de2fc4a55fe35b982ce235b",
+    "stillred/files.py": "a079aaad03f0f09fa6bcfc2fc07cd310c7c38e3c21ae706b1f4689352b5f4c74",
+    "stillred/history.py": "142455f04e51a2d5622f7776506b3b33bb37c78f98ebaa5606c2a20ff0d8db9a",
+    "stillred/junit.py": "0a3914e92e97306335f22008de6f901e228c61404b9f2bffb808491d7e5f6577",
+    "stillred/server.py": "15a758170eeae1ff9c4eeac0b6e4b02df1fe5d4a30e14603fb97390ba483e3c6"
+  },
+  "turns": 32
+}

@@ -1,0 +1,33 @@
+# Local experiments, raw CI reports and handoffs
+.local/
+.private/
+.stillred/
+.stillred-*.part
+reports/
+*.log
+*.xml
+*.whl
+*.pyz
+*.tar.gz
+*.bundle
+*.jsonl
+!bench/evidence/*.jsonl
+.env
+.env.*
+# Python and build outputs
+.venv*/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.coverage*
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+# Editor and OS state
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+!history/bench/evidence/*.jsonl

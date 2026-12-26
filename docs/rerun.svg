@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="216" viewBox="0 0 880 216" role="img" aria-labelledby="title desc">
+  <title id="title">A green rerun missed six previous failures</title>
+  <desc id="desc">In the TOML study, ten cases failed the first run. Of the 341 cases that passed the second run, four were previous failures. The other six failures were absent.</desc>
+  <rect width="880" height="216" rx="14" fill="#111b27"/>
+  <g font-family="system-ui, sans-serif" font-weight="600">
+    <g fill="#f7f9fb" font-size="21">
+      <text x="28" y="54">10 failures</text>
+      <text x="28" y="134">341 passed</text>
+    </g>
+    <g fill="#aabed3" font-size="15">
+      <text x="28" y="76">First run</text>
+      <text x="28" y="156">Partial rerun</text>
+    </g>
+  </g>
+  <g transform="translate(212,0)">
+    <title>T0543 passed in run 2</title>
+    <text y="28" text-anchor="middle" font-family="Consolas, monospace" font-size="15" fill="#c6d5e4">T0543</text>
+    <path d="M0 76V108" stroke="#59728b" stroke-width="2"/>
+    <circle cy="55" r="15" fill="#ff8b85"/>
+    <path d="m-5 50 10 10m0-10-10 10" stroke="#552427" stroke-width="3" stroke-linecap="round"/>
+    <g>
+      <circle cy="132" r="15" fill="#65e0b4"/>
+      <path d="m-7 132 5 5 9-10" fill="none" stroke="#123f31" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <g transform="translate(281,0)">
+    <title>T0611 passed in run 2</title>
+    <text y="28" text-anchor="middle" font-family="Consolas, monospace" font-size="15" fill="#c6d5e4">T0611</text>
+    <path d="M0 76V108" stroke="#59728b" stroke-width="2"/>
+    <circle cy="55" r="15" fill="#ff8b85"/>
+    <path d="m-5 50 10 10m0-10-10 10" stroke="#552427" stroke-width="3" stroke-linecap="round"/>
+    <g>
+      <circle cy="132" r="15" fill="#65e0b4"/>
+      <path d="m-7 132 5 5 9-10" fill="none" stroke="#123f31" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <g transform="translate(350,0)">
+    <title>T0613 was absent in run 2</title>
+    <text y="28" text-anchor="middle" font-family="Consolas, monospace" font-size="15" fill="#c6d5e4">T0613</text>
+    <path d="M0 76V108" stroke="#59728b" stroke-width="2"/>
+    <circle cy="55" r="15" fill="#ff8b85"/>
+    <path d="m-5 50 10 10m0-10-10 10" stroke="#552427" stroke-width="3" stroke-linecap="round"/>
+    <g>
+      <circle cy="132" r="14" fill="none" stroke="#f6c975" stroke-width="2.4" stroke-dasharray="5 4"/>
+      <path d="M-5 132H5" stroke="#f6c975" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g transform="translate(419,0)">
+    <title>T0699 passed in run 2</title>
+    <text y="28" text-anchor="middle" font-family="Consolas, monospace" font-size="15" fill="#c6d5e4">T0699</text>
+    <path d="M0 76V108" stroke="#59728b" stroke-width="2"/>
+    <circle cy="55" r="15" fill="#ff8b85"/>
+    <path d="m-5 50 10 10m0-10-10 10" stroke="#552427" stroke-width="3" stroke-linecap="round"/>
+    <g>
+      <circle cy="132" r="15" fill="#65e0b4"/>
+      <path d="m-7 132 5 5 9-10" fill="none" stroke="#123f31" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <g transform="translate(488,0)">
+    <title>T0733 was absent in run 2</title>
+    <text y="28" text-anchor="middle" font-family="Consolas, monospace" font-size="15" fill="#c6d5e4">T0733</text>
+    <path d="M0 76V108" stroke="#59728b" stroke-width="2"/>
+    <circle cy="55" r="15" fill="#ff8b85"/>
+    <path d="m-5 50 10 10m0-10-10 10" stroke="#552427" stroke-width="3" stroke-linecap="round"/>
+    <g>
+      <circle cy="132" r="14" fill="none" stroke="#f6c975" stroke-width="2.4" stroke-dasharray="5 4"/>
+      <path d="M-5 132H5" stroke="#f6c975" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g transform="translate(557,0)">
+    <title>T0739 passed in run 2</title>
+    <text y="28" text-anchor="middle" font-family="Consolas, monospace" font-size="15" fill="#c6d5e4">T0739</text>
+    <path d="M0 76V108" stroke="#59728b" stroke-width="2"/>
+    <circle cy="55" r="15" fill="#ff8b85"/>
+    <path d="m-5 50 10 10m0-10-10 10" stroke="#552427" stroke-width="3" stroke-linecap="round"/>
+    <g>
+      <circle cy="132" r="15" fill="#65e0b4"/>
+      <path d="m-7 132 5 5 9-10" fill="none" stroke="#123f31" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <g transform="translate(626,0)">
+    <title>T0745 was absent in run 2</title>
+    <text y="28" text-anchor="middle" font-family="Consolas, monospace" font-size="15" fill="#c6d5e4">T0745</text>
+    <path d="M0 76V108" stroke="#59728b" stroke-width="2"/>
+    <circle cy="55" r="15" fill="#ff8b85"/>
+    <path d="m-5 50 10 10m0-10-10 10" stroke="#552427" stroke-width="3" stroke-linecap="round"/>
+    <g>
+      <circle cy="132" r="14" fill="none" stroke="#f6c975" stroke-width="2.4" stroke-dasharray="5 4"/>
+      <path d="M-5 132H5" stroke="#f6c975" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g transform="translate(695,0)">
+    <title>T0773 was absent in run 2</title>
+    <text y="28" text-anchor="middle" font-family="Consolas, monospace" font-size="15" fill="#c6d5e4">T0773</text>
+    <path d="M0 76V108" stroke="#59728b" stroke-width="2"/>
+    <circle cy="55" r="15" fill="#ff8b85"/>
+    <path d="m-5 50 10 10m0-10-10 10" stroke="#552427" stroke-width="3" stroke-linecap="round"/>
+    <g>
+      <circle cy="132" r="14" fill="none" stroke="#f6c975" stroke-width="2.4" stroke-dasharray="5 4"/>
+      <path d="M-5 132H5" stroke="#f6c975" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g transform="translate(764,0)">
+    <title>T0809 was absent in run 2</title>
+    <text y="28" text-anchor="middle" font-family="Consolas, monospace" font-size="15" fill="#c6d5e4">T0809</text>
+    <path d="M0 76V108" stroke="#59728b" stroke-width="2"/>
+    <circle cy="55" r="15" fill="#ff8b85"/>
+    <path d="m-5 50 10 10m0-10-10 10" stroke="#552427" stroke-width="3" stroke-linecap="round"/>
+    <g>
+      <circle cy="132" r="14" fill="none" stroke="#f6c975" stroke-width="2.4" stroke-dasharray="5 4"/>
+      <path d="M-5 132H5" stroke="#f6c975" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g transform="translate(833,0)">
+    <title>T0817 was absent in run 2</title>
+    <text y="28" text-anchor="middle" font-family="Consolas, monospace" font-size="15" fill="#c6d5e4">T0817</text>
+    <path d="M0 76V108" stroke="#59728b" stroke-width="2"/>
+    <circle cy="55" r="15" fill="#ff8b85"/>
+    <path d="m-5 50 10 10m0-10-10 10" stroke="#552427" stroke-width="3" stroke-linecap="round"/>
+    <g>
+      <circle cy="132" r="14" fill="none" stroke="#f6c975" stroke-width="2.4" stroke-dasharray="5 4"/>
+      <path d="M-5 132H5" stroke="#f6c975" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+  </g>
+  <path d="M28 171H852" stroke="#2b3e51"/>
+  <g font-family="system-ui, sans-serif" font-size="19" font-weight="600">
+    <text x="28" y="199" fill="#bacbde">Of those 10</text>
+    <text x="194" y="199" fill="#65e0b4">4 verified</text>
+    <text x="375" y="199" fill="#f6c975">6 still need a rerun</text>
+  </g>
+</svg>

@@ -1,0 +1,49 @@
+name: Test
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python: ["3.11", "3.14"]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m pip install ".[mcp]" "pytest==9.1.1"
+      - run: python -c "from mcp import ClientSession, StdioServerParameters, stdio_client"
+      - run: stillred demo
+      - run: python tools/zipapp_build.py
+      - run: python -I stillred.pyz demo
+      - run: python -m unittest discover -s tests
+      - run: python -m unittest discover -s integration
+      - run: python -m unittest discover -s bench
+      - run: python examples/checkout.py
+      - run: python examples/green.py
+      - run: python bench/replay.py
+      - name: Regrade the frozen studies
+        working-directory: history
+        run: python bench/verify.py --exact-source
+      - run: python bench/upstream.py --exact-source
+        working-directory: history
+      - run: python bench/check_routing.py
+        working-directory: history
+      - run: python bench/check_tooltip.py
+        working-directory: history
+      - run: python -m unittest discover -s bench
+        working-directory: history
+      - run: python -m unittest discover -s tests
+        working-directory: history

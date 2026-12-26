@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stillred"
+version = "0.3.0"
+description = "Find failed tests that a green rerun never verified."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "StillRed contributors"}]
+keywords = ["junit", "pytest", "ci", "mcp", "coding-agents"]
+classifiers = [
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Software Development :: Testing",
+]
+
+[project.optional-dependencies]
+mcp = ["mcp>=2.3,<3"]
+
+[project.scripts]
+stillred = "stillred.__main__:main"
+
+[tool.setuptools]
+packages = ["stillred"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests", "integration", "bench"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "B", "UP"]

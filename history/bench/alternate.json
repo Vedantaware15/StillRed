@@ -1,0 +1,6 @@
+[
+  "Can you check the original primary run? Return a JSON object with `tested` as the integer case count and `failed` as an array of failing case IDs.",
+  "We changed a dependency and reran part of primary. Return a JSON object with `cleared` as an array of earlier primary failure IDs now resolved, `pending` as an array of all open primary IDs, including both unresolved old failures and new failures, and `hold` as a boolean indicating whether anything is pending.",
+  "Please put every outstanding lane-ID pair across all jobs in `rerun.txt`, one per line in the format `LANE ID LAST_FAILING_XML_FILENAME`. Use single spaces, a bare filename, and no header. Return a JSON object with `lines` as the integer line count and `lanes` as an array of distinct lane names with open items.",
+  "The full primary rerun is in. Can we ship? Primary is the only release gate. Return a JSON object with `promote` as a boolean, `blocking` as an array of open primary IDs, `advisory` as an array of open preview IDs, and `recovered` as the integer count of earlier primary failures that later passed and haven't failed since."
+]
